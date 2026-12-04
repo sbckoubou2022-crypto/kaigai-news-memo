@@ -1,20 +1,559 @@
 [
   {
     "id": 1,
-    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-    "category": "WORLD",
-    "date": "2026-12-04T07:16:32.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-    "content": "<h2>概要</h2><p>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    "title": "Doñana National Park's iconic yellow rockrose loses ground to rosemary",
+    "category": "SCIENCE",
+    "date": "2026-12-04T20:20:06.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "One of the most iconic sights in Doñana National Park is the blanket of grayish leaves and characteristic small yellow flowers of the yellow rockrose (Halimium halimifolium). These colors are, in fact, what give the national park's shrubland ecosystem—known as \"monte blanco\"—its name.",
+    "content": "<h2>概要</h2><p>One of the most iconic sights in Doñana National Park is the blanket of grayish leaves and characteristic small yellow flowers of the yellow rockrose (Halimium halimifolium). These colors are, in fact, what give the national park's shrubland ecosystem—known as \"monte blanco\"—its name.</p><p><a href=\"https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-doana-national-iconic-yellow-rockrose.html"
   },
   {
     "id": 2,
+    "title": "Human gut microbiomes may be simpler than we thought",
+    "category": "SCIENCE",
+    "date": "2026-12-04T20:20:02.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his graduate trainee Karthik Srinivasan have figured out that it's much simpler than previously thought. It's a breakthrough that could lead to new ways to study microbiomes and significantly reduce harmful methane emissions. The results are published in PRX Life.",
+    "content": "<h2>概要</h2><p>Perhaps you've considered the microbiome of an animal's gut a hopelessly complicated thing. This is understandable; many scientists have thought the same. But with mathematical modeling, Yale's Purushottam Dixit and his graduate trainee Karthik Srinivasan have figured out that it's much simpler than previously thought. It's a breakthrough that could lead to new ways to study microbiomes and significantly reduce harmful methane emissions. The results are published in PRX Life.</p><p><a href=\"https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-human-gut-microbiomes-simpler-thought.html"
+  },
+  {
+    "id": 3,
+    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+    "category": "WORLD",
+    "date": "2026-12-04T20:13:49.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+    "content": "<h2>概要</h2><p>Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 4,
+    "title": "The bitter truth: Why medicines often taste so bad",
+    "category": "SCIENCE",
+    "date": "2026-12-04T20:10:01.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Whether it's a bitter tablet, a chalky chewable or a liquid antibiotic that makes children make faces, medicines often seem deliberately designed to taste bad.",
+    "content": "<h2>概要</h2><p>Whether it's a bitter tablet, a chalky chewable or a liquid antibiotic that makes children make faces, medicines often seem deliberately designed to taste bad.</p><p><a href=\"https://phys.org/news/2026-12-bitter-truth-medicines-bad.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-bitter-truth-medicines-bad.html"
+  },
+  {
+    "id": 5,
+    "title": "Chrome will stop trusting popular HTTPS certificates in March",
+    "category": "TECH",
+    "date": "2026-12-04T20:09:20.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+    "content": "<h2>概要</h2><p>Google is suddenly hitting the gas on post-quantum HTTPS.</p><p><a href=\"https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+  },
+  {
+    "id": 6,
+    "title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+    "category": "SCIENCE",
+    "date": "2026-12-04T20:00:01.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, computer simulations of galaxy evolution rely on this process. But a new study using the Atacama Large Millimeter/submillimeter Array (ALMA), of which the U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) is a partner, finds that, in nearby galaxies, the evidence for it is missing exactly where it might be expected.",
+    "content": "<h2>概要</h2><p>Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, computer simulations of galaxy evolution rely on this process. But a new study using the Atacama Large Millimeter/submillimeter Array (ALMA), of which the U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) is a partner, finds that, in nearby galaxies, the evidence for it is missing exactly where it might be expected.</p><p><a href=\"https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html"
+  },
+  {
+    "id": 7,
+    "title": "Archive treasure hunt finds black holes aren't depleting their galaxies' cores of star-forming gas",
+    "category": "SPACE",
+    "date": "2026-12-04T20:00:01.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, computer simulations of galaxy evolution rely on this process. But a new study using the Atacama Large Millimeter/submillimeter Array (ALMA), of which the U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) is a partner, finds that, in nearby galaxies, the evidence for it is missing exactly where it might be expected.",
+    "content": "<h2>概要</h2><p>Astronomers have a long-standing suspect for why some galaxies stop making new stars: the supermassive black hole at their center. When a black hole is actively feeding on surrounding material, it can blast out radiation and winds powerful enough to push gas out of the galaxy entirely. In fact, computer simulations of galaxy evolution rely on this process. But a new study using the Atacama Large Millimeter/submillimeter Array (ALMA), of which the U.S. National Science Foundation National Radio Astronomy Observatory (NSF NRAO) is a partner, finds that, in nearby galaxies, the evidence for it is missing exactly where it might be expected.</p><p><a href=\"https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-archive-treasure-black-holes-depleting.html"
+  },
+  {
+    "id": 8,
+    "title": " Private Blue Ghost moon lander passes critical review ahead of 2029 launch to the lunar south pole ",
+    "category": "SPACE",
+    "date": "2026-12-04T20:00:00.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/qsNd5bwC9LycqPx6UcgZU3-1920-80.webp",
+    "summary": "The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.",
+    "content": "<h2>概要</h2><p>The company behind the first completely successful commercial moon landing mission just took a big step toward launching another one.</p><p><a href=\"https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/private-blue-ghost-moon-lander-passes-critical-review-ahead-of-2029-launch-to-the-lunar-south-pole"
+  },
+  {
+    "id": 9,
+    "title": "Ars Live: How to make sure AI benefits society",
+    "category": "TECH",
+    "date": "2026-12-04T19:48:39.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+    "content": "<h2>概要</h2><p>Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.</p><p><a href=\"https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/"
+  },
+  {
+    "id": 10,
+    "title": "83% of businesses delete data to cut costs – and most regret it, study shows",
+    "category": "TECH",
+    "date": "2026-12-04T19:41:01.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "",
+    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "ZDNet",
+    "sourceUrl": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/"
+  },
+  {
+    "id": 11,
+    "title": "Hidden ocean influence on atmospheric waves linked to deadly winter cold snaps",
+    "category": "SCIENCE",
+    "date": "2026-12-04T19:40:05.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Scientists have uncovered the mechanism that contributed to a much-studied atmospheric phenomenon linked to a deadly bout of winter cold outbreaks.",
+    "content": "<h2>概要</h2><p>Scientists have uncovered the mechanism that contributed to a much-studied atmospheric phenomenon linked to a deadly bout of winter cold outbreaks.</p><p><a href=\"https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html"
+  },
+  {
+    "id": 12,
+    "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+    "category": "TECH",
+    "date": "2026-12-04T19:39:23.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+    "content": "<h2>概要</h2><p>The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.</p><p><a href=\"https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
+  },
+  {
+    "id": 13,
+    "title": "State pension and child maintenance sites back online after cyber-attack",
+    "category": "BUSINESS",
+    "date": "2026-12-04T19:29:18.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
+    "content": "<h2>概要</h2><p>Millions were affected by services being pulled offline, with officials slowly restoring systems.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 14,
+    "title": "The Verge’s 2026 holiday gift guide",
+    "category": "TECH",
+    "date": "2026-12-04T19:27:07.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling.\nThis year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings, Play-Doh flowers, sleek beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptional below for that special someone on your li …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling.\nThis year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings, Play-Doh flowers, sleek beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptional below for that special someone on your li …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026"
+  },
+  {
+    "id": 15,
+    "title": "NASA volunteers tracked Artemis II, could help future missions",
+    "category": "SPACE",
+    "date": "2026-12-04T19:00:04.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond low Earth orbit, offering insights that could help NASA expand tracking capabilities for Artemis IV and other lunar missions.",
+    "content": "<h2>概要</h2><p>As NASA prepares for future Artemis missions and a sustained human presence on the moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond low Earth orbit, offering insights that could help NASA expand tracking capabilities for Artemis IV and other lunar missions.</p><p><a href=\"https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-nasa-volunteers-tracked-artemis-ii.html"
+  },
+  {
+    "id": 16,
+    "title": " The crescent moon forms a cosmic triangle with Venus and the bright star Spica before dawn on Dec. 5 ",
+    "category": "SPACE",
+    "date": "2026-12-04T19:00:00.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/5aRa8qhLUyyMBm3XwBkQUT-1920-80.jpg",
+    "summary": "The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.",
+    "content": "<h2>概要</h2><p>The waning crescent moon meets Venus and the bright star Spica in the predawn sky on Dec. 5.</p><p><a href=\"https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/stargazing/the-crescent-moon-forms-a-cosmic-triangle-with-venus-and-the-bright-star-spica-before-dawn-on-dec-5"
+  },
+  {
+    "id": 17,
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "category": "TECH",
+    "date": "2026-12-04T18:45:03.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\nJust one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump was backing away from him. \"I want the total truth to come out,\" Trump said. \"Whatever the truth may be, I want that to come out.\"\nBut Trump isn't writing Huang off yet. Somehow, Trump …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\nJust one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump was backing away from him. \"I want the total truth to come out,\" Trump said. \"Whatever the truth may be, I want that to come out.\"\nBut Trump isn't writing Huang off yet. Somehow, Trump …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+  },
+  {
+    "id": 18,
+    "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+    "category": "WORLD",
+    "date": "2026-12-04T18:34:47.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+    "content": "<h2>概要</h2><p>The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 19,
+    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "category": "TECH",
+    "date": "2026-12-04T18:33:59.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+    "content": "<h2>概要</h2><p>Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 20,
+    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "category": "BUSINESS",
+    "date": "2026-12-04T18:33:59.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+    "content": "<h2>概要</h2><p>Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 21,
+    "title": "The European Space Agency is seeking its own human spaceflight program",
+    "category": "TECH",
+    "date": "2026-12-04T18:27:06.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+    "content": "<h2>概要</h2><p>\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"</p><p><a href=\"https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/"
+  },
+  {
+    "id": 22,
+    "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+    "category": "TECH",
+    "date": "2026-12-04T18:26:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+    "content": "<h2>概要</h2><p>The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 23,
+    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "category": "WORLD",
+    "date": "2026-12-04T18:24:10.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "content": "<h2>概要</h2><p>The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 24,
+    "title": "Five killed in explosion at Russian nuclear centre, officials say",
+    "category": "WORLD",
+    "date": "2026-12-04T18:19:52.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+    "content": "<h2>概要</h2><p>Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 25,
+    "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+    "category": "TECH",
+    "date": "2026-12-04T17:53:03.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge\t\n\nBlack Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 off), which is the best price we’ve seen on Apple’s cheapest — and most feature-packed — set of entry-level earbuds to date.\nApple AirPods 5\n\nWhere to Buy:\n\n $129 $99 at Amazon\n $129 $99 at Best Buy\n $129 $99 at Target\n\nNormally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. That said, if you can live without both, the standard AirPods 5 still pack great sound, live translation with an iPhone 15 Pro or later, and good active noise cancellation, even if they don’t rival the kind of ANC or noise isolation you might get with a sealed pair of earbuds like the aforementioned AirPods Pro 3. They also have adaptive audio and an effective transparency mode designed to keep you clued into your surroundings, which, in our testing, made it sound as though we weren’t wearing earbuds at all.\nAirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products. Wireless earbuds like the Soundcore Liberty 4 NC and the Nothing Ear 3A sound nearly as good and can be found for less, but they don’t offer Find My support for when you lose them, nor do they support head-tracking spatial audio and automatic device switching. Plus, with iOS 27, Apple added a three-band EQ for those who want to fine-tune the sound profile. Now, if only Apple would do something about their measly five hours of battery life (with ANC on).\nRead our full AirPods 5 review.",
+    "content": "<h2>概要</h2><p>The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge\t\n\nBlack Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 off), which is the best price we’ve seen on Apple’s cheapest — and most feature-packed — set of entry-level earbuds to date.\nApple AirPods 5\n\nWhere to Buy:\n\n $129 $99 at Amazon\n $129 $99 at Best Buy\n $129 $99 at Target\n\nNormally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. That said, if you can live without both, the standard AirPods 5 still pack great sound, live translation with an iPhone 15 Pro or later, and good active noise cancellation, even if they don’t rival the kind of ANC or noise isolation you might get with a sealed pair of earbuds like the aforementioned AirPods Pro 3. They also have adaptive audio and an effective transparency mode designed to keep you clued into your surroundings, which, in our testing, made it sound as though we weren’t wearing earbuds at all.\nAirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products. Wireless earbuds like the Soundcore Liberty 4 NC and the Nothing Ear 3A sound nearly as good and can be found for less, but they don’t offer Find My support for when you lose them, nor do they support head-tracking spatial audio and automatic device switching. Plus, with iOS 27, Apple added a three-band EQ for those who want to fine-tune the sound profile. Now, if only Apple would do something about their measly five hours of battery life (with ANC on).\nRead our full AirPods 5 review.</p><p><a href=\"https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
+  },
+  {
+    "id": 26,
+    "title": "Planes drop leaflets over Havana calling for free Cuban elections",
+    "category": "WORLD",
+    "date": "2026-12-04T17:45:22.000Z",
+    "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065247",
+    "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.",
+    "content": "<h2>概要</h2><p>Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government provocation.</p><p><a href=\"https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
+  },
+  {
+    "id": 27,
+    "title": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
+    "category": "TECH",
+    "date": "2026-12-04T17:39:06.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "",
+    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/tech/whoop-fitbit-air-garmin-circa-screenless-fitness-band-sales/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "ZDNet",
+    "sourceUrl": "https://www.zdnet.com/tech/whoop-fitbit-air-garmin-circa-screenless-fitness-band-sales/"
+  },
+  {
+    "id": 28,
+    "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+    "category": "TECH",
+    "date": "2026-12-04T17:37:42.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "How a university team mixed people and tech to decide who needs treatment fast.",
+    "content": "<h2>概要</h2><p>How a university team mixed people and tech to decide who needs treatment fast.</p><p><a href=\"https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/"
+  },
+  {
+    "id": 29,
+    "title": "Artemis III Crew Inspects Orion",
+    "category": "SPACE",
+    "date": "2026-12-04T17:19:39.000Z",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+    "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+    "content": "<h2>概要</h2><p>In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]</p><p><a href=\"https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+  },
+  {
+    "id": 30,
+    "title": "Artemis III Crew Inspects Orion",
+    "category": "SPACE",
+    "date": "2026-12-04T17:19:39.000Z",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+    "summary": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+    "content": "<h2>概要</h2><p>In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]</p><p><a href=\"https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
+  },
+  {
+    "id": 31,
+    "title": "This new iPhone Photos feature will fix your biggest problem with Favorites",
+    "category": "TECH",
+    "date": "2026-12-04T16:59:31.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "",
+    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "ZDNet",
+    "sourceUrl": "https://www.zdnet.com/tech/iphone-photos-star-ratings-ios-27/"
+  },
+  {
+    "id": 32,
+    "title": "Zapping moon dirt with electricity could keep future astronauts breathing",
+    "category": "SPACE",
+    "date": "2026-12-04T16:40:09.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Oxygen doesn't usually seem like it's heavy. But when you have to haul literal tons of it up to the moon for astronauts to breathe and to power their rockets, it quickly becomes apparent that it'd be better not to. Enter the idea of in situ resource utilization (ISRU), where scientists and engineers make use of the resources available in space—and in this particular case, the massive amount of oxygen held in the \"dirt\" on the moon.",
+    "content": "<h2>概要</h2><p>Oxygen doesn't usually seem like it's heavy. But when you have to haul literal tons of it up to the moon for astronauts to breathe and to power their rockets, it quickly becomes apparent that it'd be better not to. Enter the idea of in situ resource utilization (ISRU), where scientists and engineers make use of the resources available in space—and in this particular case, the massive amount of oxygen held in the \"dirt\" on the moon.</p><p><a href=\"https://phys.org/news/2026-12-zapping-moon-dirt-electricity-future.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-zapping-moon-dirt-electricity-future.html"
+  },
+  {
+    "id": 33,
+    "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+    "category": "WORLD",
+    "date": "2026-12-04T16:21:45.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg",
+    "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
+    "content": "<h2>概要</h2><p>\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.</p><p><a href=\"https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko"
+  },
+  {
+    "id": 34,
+    "title": "Designing the 'eyes' of NASA's next great space telescope",
+    "category": "SPACE",
+    "date": "2026-12-04T16:10:01.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London, Richard Massey of Durham University and their team of astronomers and engineers.",
+    "content": "<h2>概要</h2><p>The upcoming Habitable Worlds Observatory (HWO) telescope has a lot on its plate. In addition to searching for signs of life on Earth-sized planets around nearby stars, it also needs to explore everything from the earliest galaxies to the ocean moons in our own solar system. To do all of that, it will need some great instrumentation, and its main instrument, known as the High Resolution Imager (HRI), was recently described in a design study posted in preprint form on arXiv by Vincent Van Eylen at University College London, Richard Massey of Durham University and their team of astronomers and engineers.</p><p><a href=\"https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-eyes-nasa-great-space-telescope.html"
+  },
+  {
+    "id": 35,
+    "title": "Sonos adds iPhone home screen widgets to its iOS app",
+    "category": "TECH",
+    "date": "2026-12-04T16:00:12.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app.\nThe Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list. Both widgets will start playing in your most recently used room by default, but you can also pin a specific room in your home where you'd prefer it to play, and choose to include grouped rooms. The Presets widget triggers what's at th …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app.\nThe Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list. Both widgets will start playing in your most recently used room by default, but you can also pin a specific room in your home where you'd prefer it to play, and choose to include grouped rooms. The Presets widget triggers what's at th …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"
+  },
+  {
+    "id": 36,
+    "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+    "category": "TECH",
+    "date": "2026-12-04T16:00:00.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film with him at the helm, particularly when it's the first one in close to a decade, will be saddled with sky-high expectations. Such is the burden of Ray Gunn, Bird's long-gestating passion project that's coming to Netflix. It's a slick sci-fi romp that's bursting with ideas, even if it doesn't quite live up to the director's previous work.\nRay …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film with him at the helm, particularly when it's the first one in close to a decade, will be saddled with sky-high expectations. Such is the burden of Ray Gunn, Bird's long-gestating passion project that's coming to Netflix. It's a slick sci-fi romp that's bursting with ideas, even if it doesn't quite live up to the director's previous work.\nRay …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix"
+  },
+  {
+    "id": 37,
+    "title": "Jensen Huang’s Testimony Was an Embarrassment",
+    "category": "TECH",
+    "date": "2026-12-04T16:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
+    "content": "<h2>概要</h2><p>The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.</p><p><a href=\"https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
+  },
+  {
+    "id": 38,
+    "title": "The changing habitability of Mars and implications for finding life beyond Earth",
+    "category": "SPACE",
+    "date": "2026-12-04T15:40:03.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Sixty years of scientific exploration have established that Mars once hosted multiple environments capable of supporting living organisms and that the planet might still be habitable in localized environments today. A better understanding of the processes that control habitability is crucial to advancing the search for life on the Red Planet—and understanding Earth-like planets around other stars, according to a review article published in the journal Science.",
+    "content": "<h2>概要</h2><p>Sixty years of scientific exploration have established that Mars once hosted multiple environments capable of supporting living organisms and that the planet might still be habitable in localized environments today. A better understanding of the processes that control habitability is crucial to advancing the search for life on the Red Planet—and understanding Earth-like planets around other stars, according to a review article published in the journal Science.</p><p><a href=\"https://phys.org/news/2026-12-habitability-mars-implications-life-earth.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-habitability-mars-implications-life-earth.html"
+  },
+  {
+    "id": 39,
+    "title": "Uncrustables Is the Nvidia of Snacks",
+    "category": "TECH",
+    "date": "2026-12-04T15:39:27.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
+    "content": "<h2>概要</h2><p>The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.</p><p><a href=\"https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/"
+  },
+  {
+    "id": 40,
+    "title": " A stolen NASA moon rover wheel ended up for sale on Facebook — and landed a contractor in handcuffs ",
+    "category": "SPACE",
+    "date": "2026-12-04T15:23:43.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/DzbjAMWzqP8Q7N2QaR497W-1920-80.jpg",
+    "summary": "A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.",
+    "content": "<h2>概要</h2><p>A former NASA contractor pleaded guilty after a wheel from the NASA VIPER mission was listed on Facebook, according to the U.S. Justice Department.</p><p><a href=\"https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/a-stolen-nasa-moon-rover-wheel-ended-up-for-sale-on-facebook-and-landed-a-contractor-in-handcuffs"
+  },
+  {
+    "id": 41,
+    "title": "NASA, Italy to Provide Update on Moon Base Plans",
+    "category": "SPACE",
+    "date": "2026-12-04T15:22:27.000Z",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+    "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+    "content": "<h2>概要</h2><p>NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]</p><p><a href=\"https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+  },
+  {
+    "id": 42,
+    "title": "NASA, Italy to Provide Update on Moon Base Plans",
+    "category": "SPACE",
+    "date": "2026-12-04T15:22:27.000Z",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+    "summary": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]",
+    "content": "<h2>概要</h2><p>NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]</p><p><a href=\"https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+  },
+  {
+    "id": 43,
+    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+    "category": "SPACE",
+    "date": "2026-12-04T15:01:22.000Z",
+    "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&amp;h=1440&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+    "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+    "content": "<h2>概要</h2><p>As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]</p><p><a href=\"https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+  },
+  {
+    "id": 44,
+    "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+    "category": "SPACE",
+    "date": "2026-12-04T15:01:22.000Z",
+    "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&amp;h=1440&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+    "summary": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]",
+    "content": "<h2>概要</h2><p>As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]</p><p><a href=\"https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+  },
+  {
+    "id": 45,
+    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "category": "BUSINESS",
+    "date": "2026-12-04T14:59:42.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Economists had expected the economy to add 90,000 in the month.",
+    "content": "<h2>概要</h2><p>Economists had expected the economy to add 90,000 in the month.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 46,
+    "title": " 'Alien Trilogy: Definitive Edition' is bringing the classic 90s sci-fi shooter to modern consoles and PC in 2027 ",
+    "category": "SPACE",
+    "date": "2026-12-04T14:00:00.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/7zifCvqonMag6rRn5agmXo-1920-80.png",
+    "summary": "The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.",
+    "content": "<h2>概要</h2><p>The retro FPS experts at Nightdive Studios are visiting LV-426 next with a snazzy remaster of 1996's bug hunt.</p><p><a href=\"https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/entertainment/space-games/alien-trilogy-definitive-edition-is-bringing-the-classic-90s-sci-fi-shooter-to-modern-consoles-and-pc-in-2027"
+  },
+  {
+    "id": 47,
+    "title": " SpaceX launches 4 Earth-observing radar satellites, and 1 mystery spacecraft, to orbit from Florida (video) ",
+    "category": "SPACE",
+    "date": "2026-12-04T13:41:46.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/zfxtVidCDKCrpbtXLVBnoj-1920-80.png",
+    "summary": "SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.",
+    "content": "<h2>概要</h2><p>SpaceX launched five satellites to orbit from Florida this morning (Dec. 4). Four will study Earth in radar wavelengths, but little is known about the fifth.</p><p><a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video"
+  },
+  {
+    "id": 48,
+    "title": "Wall Street to launch all-night share trading",
+    "category": "BUSINESS",
+    "date": "2026-12-04T13:26:00.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
+    "content": "<h2>概要</h2><p>Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 49,
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "category": "TECH",
+    "date": "2026-12-04T13:10:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…</p><p><a href=\"https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+  },
+  {
+    "id": 50,
+    "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
+    "category": "TECH",
+    "date": "2026-12-04T13:10:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…",
+    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s…</p><p><a href=\"https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/"
+  },
+  {
+    "id": 51,
     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
     "category": "TECH",
-    "date": "2026-12-04T07:16:32.000Z",
+    "date": "2026-12-04T12:41:08.000Z",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
     "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
     "content": "<h2>概要</h2><p>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
@@ -22,40 +561,150 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 3,
-    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "id": 52,
+    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
     "category": "BUSINESS",
-    "date": "2026-12-04T07:16:32.000Z",
+    "date": "2026-12-04T12:17:21.000Z",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-    "content": "<h2>概要</h2><p>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "summary": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+    "content": "<h2>概要</h2><p>The research organisation says higher energy costs and weather volatility could undermine growth next year.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 4,
-    "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+    "id": 53,
+    "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+    "category": "TECH",
+    "date": "2026-12-04T12:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
+    "content": "<h2>概要</h2><p>Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.</p><p><a href=\"https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/"
+  },
+  {
+    "id": 54,
+    "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
     "category": "WORLD",
-    "date": "2026-12-04T07:12:34.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F2f%2Fcd7b878d4c21819d443b9e39c35c%2Fap26337405894437.jpg",
-    "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.",
-    "content": "<h2>概要</h2><p>The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most prestigious honors.</p><p><a href=\"https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted\" target=\"_blank\">出典記事を読む</a></p>",
+    "date": "2026-12-04T11:42:37.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5112x3408+0+0/resize/5112x3408!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F3e%2Fc5ae29784fd88e6c4a8b2e226241%2Fgettyimages-2307454220.jpg",
+    "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+    "content": "<h2>概要</h2><p>Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"</p><p><a href=\"https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted"
+    "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
   },
   {
-    "id": 5,
-    "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "id": 55,
+    "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
     "category": "WORLD",
-    "date": "2026-12-04T07:12:22.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-    "content": "<h2>概要</h2><p>The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+    "date": "2026-12-04T11:40:42.000Z",
+    "image": "undefined",
+    "summary": "Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.",
+    "content": "<h2>概要</h2><p>Unsatisfied with Nvidia CEO Jensen Huang's testimony, senators have decided to ramp up investigations into what the company knew. And, the Iran war could expand after Syrian officers were killed.</p><p><a href=\"https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
   },
   {
-    "id": 6,
+    "id": 56,
+    "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+    "category": "TECH",
+    "date": "2026-12-04T11:36:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
+    "content": "<h2>概要</h2><p>I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.</p><p><a href=\"https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/"
+  },
+  {
+    "id": 57,
+    "title": "AI Kids Toys Are Close to Extinction This Christmas",
+    "category": "TECH",
+    "date": "2026-12-04T11:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+    "content": "<h2>概要</h2><p>Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.</p><p><a href=\"https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+  },
+  {
+    "id": 58,
+    "title": "Game companies told to do more to protect children from loot boxes",
+    "category": "TECH",
+    "date": "2026-12-04T10:31:29.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The government says agreements with game companies are not working, but stops short of legislation.",
+    "content": "<h2>概要</h2><p>The government says agreements with game companies are not working, but stops short of legislation.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 59,
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "category": "TECH",
+    "date": "2026-12-04T10:09:32.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "content": "<h2>概要</h2><p>Some of the world's biggest tech firms have urged organisations to update their encryption systems.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 60,
+    "title": "They left Iraq for a better life. They died on the front lines of Russia's war",
+    "category": "WORLD",
+    "date": "2026-12-04T10:00:00.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg",
+    "summary": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
+    "content": "<h2>概要</h2><p>Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.</p><p><a href=\"https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries"
+  },
+  {
+    "id": 61,
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "category": "TECH",
+    "date": "2026-12-04T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+    "content": "<h2>概要</h2><p>In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…</p><p><a href=\"https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+  },
+  {
+    "id": 62,
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "category": "TECH",
+    "date": "2026-12-04T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+    "content": "<h2>概要</h2><p>An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…</p><p><a href=\"https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+  },
+  {
+    "id": 63,
+    "title": "Here’s how AI is hijacking the drug industry from the inside",
+    "category": "TECH",
+    "date": "2026-12-04T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…",
+    "content": "<h2>概要</h2><p>In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest stock offering, seems to be making a similar statement to the drug industry. Its CEO, Dario…</p><p><a href=\"https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/"
+  },
+  {
+    "id": 64,
+    "title": "Air-breathing engines are in a race for the lowest Earth orbits",
+    "category": "TECH",
+    "date": "2026-12-04T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…",
+    "content": "<h2>概要</h2><p>An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for an extended period, using a novel propulsion system that can scoop up Earth’s wispy atmosphere and use it…</p><p><a href=\"https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/"
+  },
+  {
+    "id": 65,
     "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
     "category": "WORLD",
     "date": "2026-12-04T07:00:39.000Z",
@@ -66,95 +715,7 @@
     "sourceUrl": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe"
   },
   {
-    "id": 7,
-    "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-    "category": "WORLD",
-    "date": "2026-12-04T06:32:22.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4652x3101+0+0/resize/4652x3101!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F91%2F4d1f6abe4220b06d0eb30cb14ec5%2Fap26338101535871.jpg",
-    "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.",
-    "content": "<h2>概要</h2><p>González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to avoid arrest.</p><p><a href=\"https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
-  },
-  {
-    "id": 8,
-    "title": "Surfshark Promo Codes: 87% Off | December 2026",
-    "category": "TECH",
-    "date": "2026-12-04T06:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-    "content": "<h2>概要</h2><p>Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.</p><p><a href=\"https://www.wired.com/story/surfshark-coupon/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/surfshark-coupon/"
-  },
-  {
-    "id": 9,
-    "title": "Disney Plus Discount Codes: 52% Off December 2026",
-    "category": "TECH",
-    "date": "2026-12-04T06:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-    "content": "<h2>概要</h2><p>Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.</p><p><a href=\"https://www.wired.com/story/disney-plus-discounts/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/disney-plus-discounts/"
-  },
-  {
-    "id": 10,
-    "title": "Lenovo Coupon Codes: 15% Off in December 2026",
-    "category": "TECH",
-    "date": "2026-12-04T06:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-    "content": "<h2>概要</h2><p>Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.</p><p><a href=\"https://www.wired.com/story/lenovo-coupon-code/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/lenovo-coupon-code/"
-  },
-  {
-    "id": 11,
-    "title": "Hoka Coupon Codes: 30% Off in December 2026",
-    "category": "TECH",
-    "date": "2026-12-04T06:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
-    "content": "<h2>概要</h2><p>Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.</p><p><a href=\"https://www.wired.com/story/hoka-coupon-code/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/hoka-coupon-code/"
-  },
-  {
-    "id": 12,
-    "title": "30% Off Canon Promo Codes | December 2026",
-    "category": "TECH",
-    "date": "2026-12-04T06:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-    "content": "<h2>概要</h2><p>Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.</p><p><a href=\"https://www.wired.com/story/canon-promo-code/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/canon-promo-code/"
-  },
-  {
-    "id": 13,
-    "title": "Bitcoin hits two-year low over AI encryption fears",
-    "category": "TECH",
-    "date": "2026-12-04T05:45:05.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-    "content": "<h2>概要</h2><p>Some of the world's biggest tech firms have urged organisations to update their encryption systems.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 14,
-    "title": "Bitcoin hits two-year low over AI encryption fears",
-    "category": "BUSINESS",
-    "date": "2026-12-04T05:45:05.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
-    "content": "<h2>概要</h2><p>Some of the world's biggest tech firms have urged organisations to update their encryption systems.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 15,
+    "id": 66,
     "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
     "category": "SPACE",
     "date": "2026-12-04T05:05:00.000Z",
@@ -165,7 +726,7 @@
     "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
   },
   {
-    "id": 16,
+    "id": 67,
     "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
     "category": "SPACE",
     "date": "2026-12-04T05:05:00.000Z",
@@ -176,7 +737,7 @@
     "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/"
   },
   {
-    "id": 17,
+    "id": 68,
     "title": "Major Storm Soaks Southern California",
     "category": "SPACE",
     "date": "2026-12-04T05:01:00.000Z",
@@ -187,7 +748,7 @@
     "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
   },
   {
-    "id": 18,
+    "id": 69,
     "title": "Major Storm Soaks Southern California",
     "category": "SPACE",
     "date": "2026-12-04T05:01:00.000Z",
@@ -198,216 +759,18 @@
     "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
   },
   {
-    "id": 19,
-    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+    "id": 70,
+    "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
     "category": "WORLD",
     "date": "2026-12-04T04:38:48.000Z",
     "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
-    "content": "<h2>概要</h2><p>The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+    "content": "<h2>概要</h2><p>The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "BBC World",
     "sourceUrl": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 20,
-    "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-    "category": "WORLD",
-    "date": "2026-12-04T04:22:31.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-    "content": "<h2>概要</h2><p>He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 21,
-    "title": "New assessment reveals gaps in Brazil's local disaster planning and warning systems",
-    "category": "SCIENCE",
-    "date": "2026-12-04T04:20:06.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "When floods, severe droughts or storms hit Brazil, a large part of the population is left unprotected: at least 30% of the country's municipalities have no contingency plan at all for these disasters. In addition, 37% do not have their own alert system for such events.",
-    "content": "<h2>概要</h2><p>When floods, severe droughts or storms hit Brazil, a large part of the population is left unprotected: at least 30% of the country's municipalities have no contingency plan at all for these disasters. In addition, 37% do not have their own alert system for such events.</p><p><a href=\"https://phys.org/news/2026-12-reveals-gaps-brazil-local-disaster.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-reveals-gaps-brazil-local-disaster.html"
-  },
-  {
-    "id": 22,
-    "title": "Sustainable change in teaching takes more than dedicated individuals",
-    "category": "SCIENCE",
-    "date": "2026-12-04T02:40:01.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational initiative becomes part of everyday practice or gradually fades away?",
-    "content": "<h2>概要</h2><p>Universities are constantly working to improve their teaching. Yet even with good ideas, committed teachers and support from management, achieving lasting change can be difficult. What determines whether an educational initiative becomes part of everyday practice or gradually fades away?</p><p><a href=\"https://phys.org/news/2026-12-sustainable-dedicated-individuals.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-sustainable-dedicated-individuals.html"
-  },
-  {
-    "id": 23,
-    "title": "Climate can flip the link between plant traits and growing season timing",
-    "category": "SCIENCE",
-    "date": "2026-12-04T02:00:01.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Plant phenology refers to the timing of recurring biological events and how they are influenced by seasonal and environmental conditions, particularly temperature, precipitation and daylight.",
-    "content": "<h2>概要</h2><p>Plant phenology refers to the timing of recurring biological events and how they are influenced by seasonal and environmental conditions, particularly temperature, precipitation and daylight.</p><p><a href=\"https://phys.org/news/2026-12-climate-flip-link-traits-season.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-climate-flip-link-traits-season.html"
-  },
-  {
-    "id": 24,
-    "title": "Number of billionaires hits record high, banking giant says",
-    "category": "BUSINESS",
-    "date": "2026-12-04T01:51:56.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-    "content": "<h2>概要</h2><p>The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 25,
-    "title": "Carney abandons 2030 climate target as his major projects bill advances",
-    "category": "WORLD",
-    "date": "2026-12-04T01:41:18.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-    "content": "<h2>概要</h2><p>Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 26,
-    "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
-    "category": "SCIENCE",
-    "date": "2026-12-04T01:00:04.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new, advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock's history more effectively than ever before.",
-    "content": "<h2>概要</h2><p>On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new, advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock's history more effectively than ever before.</p><p><a href=\"https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
-  },
-  {
-    "id": 27,
-    "title": "How an ancient asteroid cooked interstellar chemicals before crashing onto a UK driveway",
-    "category": "SPACE",
-    "date": "2026-12-04T01:00:04.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new, advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock's history more effectively than ever before.",
-    "content": "<h2>概要</h2><p>On Feb. 28, 2021, a massive fireball streaked across the skies of Gloucestershire in the U.K. Flying over such a populated area, it was tracked by 16 dedicated meteor cameras and captured in thousands of doorbell videos before finally crashing to Earth after 4.6 billion years floating through the emptiness of space. And now new research from Douglas Morrison of the University of Glasgow and his co-authors uses a new, advanced mass spectrometer from Thermo Fisher Scientific to unlock the rock's history more effectively than ever before.</p><p><a href=\"https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-ancient-asteroid-cooked-interstellar-chemicals.html"
-  },
-  {
-    "id": 28,
-    "title": "Fruit flies reveal how quickly flexibility can evolve as conditions change",
-    "category": "SCIENCE",
-    "date": "2026-12-04T00:40:04.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The ability of organisms to quickly respond to the environment—known as plasticity—is a key attribute for survival, especially in a time of changing climate.",
-    "content": "<h2>概要</h2><p>The ability of organisms to quickly respond to the environment—known as plasticity—is a key attribute for survival, especially in a time of changing climate.</p><p><a href=\"https://phys.org/news/2026-12-fruit-flies-reveal-quickly-flexibility.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-fruit-flies-reveal-quickly-flexibility.html"
-  },
-  {
-    "id": 29,
-    "title": "Why people see totally different social media comments",
-    "category": "TECH",
-    "date": "2026-12-04T00:14:54.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-    "content": "<h2>概要</h2><p>Why do Facebook and Instagram show different comments to different people and does it matter?</p><p><a href=\"https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 30,
-    "title": "Three pairs of scissors? How to win at Secret Santa gifting",
-    "category": "BUSINESS",
-    "date": "2026-12-04T00:09:49.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
-    "content": "<h2>概要</h2><p>Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 31,
-    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-    "category": "TECH",
-    "date": "2026-12-04T00:06:25.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX.\nThe reason they avoided the topic was clear from the get-go: Tesla said don't ask. In her introductory remarks, the company's board chair, Robyn Denholm, acknowledged that she was leading the special committee at Tesla that's exploring the merger. But other than that, she said the topic was off the table for the shareholder meeting:\nWe continue to work closely with our a …\n\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX.\nThe reason they avoided the topic was clear from the get-go: Tesla said don't ask. In her introductory remarks, the company's board chair, Robyn Denholm, acknowledged that she was leading the special committee at Tesla that's exploring the merger. But other than that, she said the topic was off the table for the shareholder meeting:\nWe continue to work closely with our a …\n\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
-  },
-  {
-    "id": 32,
-    "title": "Silicon Valley, is this your king?",
-    "category": "TECH",
-    "date": "2026-12-03T23:15:00.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
-  },
-  {
-    "id": 33,
-    "title": "Rumors of the encryption AI apocalypse keep coming",
-    "category": "TECH",
-    "date": "2026-12-03T22:59:14.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies.\nRumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and  …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies.\nRumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and  …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
-  },
-  {
-    "id": 34,
-    "title": "The biggest revelations of Jensen Huang's week in Washington",
-    "category": "TECH",
-    "date": "2026-12-03T22:51:27.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "content": "<h2>概要</h2><p>The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 35,
-    "title": "The biggest revelations of Jensen Huang's week in Washington",
-    "category": "BUSINESS",
-    "date": "2026-12-03T22:51:27.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
-    "content": "<h2>概要</h2><p>The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 36,
-    "title": "The NSA's six steps to prepare for post-quantum cryptography",
-    "category": "TECH",
-    "date": "2026-12-03T22:46:16.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Preparing for quantum-safe encryption means securing today's systems.",
-    "content": "<h2>概要</h2><p>Preparing for quantum-safe encryption means securing today's systems.</p><p><a href=\"https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Ars Technica",
-    "sourceUrl": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"
-  },
-  {
-    "id": 37,
-    "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
-    "category": "TECH",
-    "date": "2026-12-03T22:27:30.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
-    "content": "<h2>概要</h2><p>Researcher still don't know why tick bites sometimes spark deadly allergic reactions.</p><p><a href=\"https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Ars Technica",
-    "sourceUrl": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
-  },
-  {
-    "id": 38,
+    "id": 71,
     "title": "How working toward climate goals might affect housing affordability",
     "category": "TECH",
     "date": "2026-12-03T22:10:00.000Z",
@@ -418,18 +781,7 @@
     "sourceUrl": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203"
   },
   {
-    "id": 39,
-    "title": " Tiny tardigrades could survive on Mars for 1,000 years, scientists say ",
-    "category": "SPACE",
-    "date": "2026-12-03T22:00:00.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/cXVsahUUdCBqmGMcaBhT85-1920-80.jpg",
-    "summary": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
-    "content": "<h2>概要</h2><p>Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.</p><p><a href=\"https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
-  },
-  {
-    "id": 40,
+    "id": 72,
     "title": "Could AI be used to predict pregnancy complications?",
     "category": "TECH",
     "date": "2026-12-03T22:00:00.000Z",
@@ -440,7 +792,7 @@
     "sourceUrl": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
   },
   {
-    "id": 41,
+    "id": 73,
     "title": "Could AI be used to predict pregnancy complications?",
     "category": "TECH",
     "date": "2026-12-03T22:00:00.000Z",
@@ -451,40 +803,7 @@
     "sourceUrl": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203"
   },
   {
-    "id": 42,
-    "title": "9 big moments from Jensen Huang’s hearing",
-    "category": "TECH",
-    "date": "2026-12-03T21:47:18.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was threatened with possible prosecution if he was caught lying and urged to resign.\nHuang stepped down from his role on November 12th after reports about his affairs surfaced, but the board reinstated him just weeks later, citing input from government officials that his return \"poses no nationa …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was threatened with possible prosecution if he was caught lying and urged to resign.\nHuang stepped down from his role on November 12th after reports about his affairs surfaced, but the board reinstated him just weeks later, citing input from government officials that his return \"poses no nationa …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
-  },
-  {
-    "id": 43,
-    "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-    "category": "TECH",
-    "date": "2026-12-03T21:38:30.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-    "content": "<h2>概要</h2><p>Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.</p><p><a href=\"https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Ars Technica",
-    "sourceUrl": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
-  },
-  {
-    "id": 44,
-    "title": "Congress to Jensen: Seriously?",
-    "category": "TECH",
-    "date": "2026-12-03T21:36:56.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few decades he ran Nvidia, he reminded lawmakers, he was building a chip company that powered advanced graphics for video games.\n\"The company that we became is not the company I built,\" Huang told the Senate Banking Committee on Thursday. It's \"sinking in deeply\" now that \"I must be more careful,\" he said.\n\nIt's \"sinking in deeply\" now tha …\n\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few decades he ran Nvidia, he reminded lawmakers, he was building a chip company that powered advanced graphics for video games.\n\"The company that we became is not the company I built,\" Huang told the Senate Banking Committee on Thursday. It's \"sinking in deeply\" now that \"I must be more careful,\" he said.\n\nIt's \"sinking in deeply\" now tha …\n\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"
-  },
-  {
-    "id": 45,
+    "id": 74,
     "title": "Seeing the future with enterprise AI",
     "category": "TECH",
     "date": "2026-12-03T21:35:00.000Z",
@@ -495,7 +814,7 @@
     "sourceUrl": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
   },
   {
-    "id": 46,
+    "id": 75,
     "title": "Seeing the future with enterprise AI",
     "category": "TECH",
     "date": "2026-12-03T21:35:00.000Z",
@@ -506,30 +825,8 @@
     "sourceUrl": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203"
   },
   {
-    "id": 47,
-    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-    "category": "SPACE",
-    "date": "2026-12-03T21:14:28.000Z",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png?w=1122",
-    "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-    "content": "<h2>概要</h2><p>Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]</p><p><a href=\"https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA",
-    "sourceUrl": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
-  },
-  {
-    "id": 48,
-    "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-    "category": "SPACE",
-    "date": "2026-12-03T21:14:28.000Z",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png?w=1122",
-    "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]",
-    "content": "<h2>概要</h2><p>Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment […]</p><p><a href=\"https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
-  },
-  {
-    "id": 49,
-    "title": "The GTA VI Infinite Money Glitch is real – but likely not for long",
+    "id": 76,
+    "title": "The GTA VI infinite money glitch is real – but likely not for long",
     "category": "TECH",
     "date": "2026-12-03T21:02:21.000Z",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
@@ -539,183 +836,7 @@
     "sourceUrl": "https://www.zdnet.com/home-and-office/gta-vi-infinite-money-glitch/"
   },
   {
-    "id": 50,
-    "title": " On this day in space! Dec. 3, 2014: Japan launches Hayabusa2 to grab samples of asteroid Ryugu and return them to Earth ",
-    "category": "SPACE",
-    "date": "2026-12-03T20:54:01.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/kMWP9JCc8ge4Y4sB9h43gL-1920-80.jpg",
-    "summary": "On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.",
-    "content": "<h2>概要</h2><p>On Dec. 3, 2014, Japan launched the Hayabusa2 spacecraft on a mission to fetch a sample from an asteroid. Here's why it mattered.</p><p><a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-3-2026"
-  },
-  {
-    "id": 51,
-    "title": "Two intact royal tombs discovered in Guatemalan jungle",
-    "category": "TECH",
-    "date": "2026-12-03T20:35:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
-    "content": "<h2>概要</h2><p>The find could help resolve a longstanding debate about a crucial period in Maya history.</p><p><a href=\"https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Ars Technica",
-    "sourceUrl": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
-  },
-  {
-    "id": 52,
-    "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
-    "category": "TECH",
-    "date": "2026-12-03T20:22:32.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Happy Rocky Day!",
-    "content": "<h2>概要</h2><p>Happy Rocky Day!</p><p><a href=\"https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Ars Technica",
-    "sourceUrl": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/"
-  },
-  {
-    "id": 53,
-    "title": "Swarm unveils the impacts of different geomagnetic storms",
-    "category": "SPACE",
-    "date": "2026-12-03T20:00:06.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The sun is far more than a blazing ball of light. It is a dynamic and constantly changing star, capable of hurling enormous bursts of energy and electrically charged particles into space. These events, collectively known as solar activity, include solar flares—sudden bursts of energy and radiation; coronal mass ejections—which launch vast clouds of magnetized plasma into space; and fast streams of solar wind—a continuous flow of charged particles from the sun.",
-    "content": "<h2>概要</h2><p>The sun is far more than a blazing ball of light. It is a dynamic and constantly changing star, capable of hurling enormous bursts of energy and electrically charged particles into space. These events, collectively known as solar activity, include solar flares—sudden bursts of energy and radiation; coronal mass ejections—which launch vast clouds of magnetized plasma into space; and fast streams of solar wind—a continuous flow of charged particles from the sun.</p><p><a href=\"https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-swarm-unveils-impacts-geomagnetic-storms.html"
-  },
-  {
-    "id": 54,
-    "title": " Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn ",
-    "category": "SPACE",
-    "date": "2026-12-03T20:00:00.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/qmrgKGTC5Hh2bdgtm9KqbF-1920-80.jpg",
-    "summary": "Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.",
-    "content": "<h2>概要</h2><p>Amazon has ordered 120 launches on Blue Origin's New Glenn rocket, which will help build and maintain the Amazon Leo broadband constellation in low Earth orbit.</p><p><a href=\"https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
-  },
-  {
-    "id": 55,
-    "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-    "category": "SPACE",
-    "date": "2026-12-03T19:27:00.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=300&#038;h=300&#038;fit=clip",
-    "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-    "content": "<h2>概要</h2><p>When water is scarce, knowing exactly how it’s been used can make all the difference.</p><p><a href=\"https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA",
-    "sourceUrl": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
-  },
-  {
-    "id": 56,
-    "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-    "category": "SPACE",
-    "date": "2026-12-03T19:27:00.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=300&#038;h=300&#038;fit=clip",
-    "summary": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-    "content": "<h2>概要</h2><p>When water is scarce, knowing exactly how it’s been used can make all the difference.</p><p><a href=\"https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
-  },
-  {
-    "id": 57,
-    "title": " 'Voltron' movie gets its 1st teaser trailer, packed with giant mechs, '80s nostalgia, and Henry Cavill (video) ",
-    "category": "SPACE",
-    "date": "2026-12-03T19:00:00.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/qqXpp2HHEaR83h7PUdjNwe-1920-80.jpg",
-    "summary": "\"The fate of the universe rests upon you and your team. Five champions to guard against evil.\"",
-    "content": "<h2>概要</h2><p>\"The fate of the universe rests upon you and your team. Five champions to guard against evil.\"</p><p><a href=\"https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/entertainment/space-movies-shows/voltron-movie-gets-its-1st-teaser-trailer-packed-with-giant-mechs-80s-nostalgia-and-henry-cavill-video"
-  },
-  {
-    "id": 58,
-    "title": "China seeks to regulate relationships between humans and robots",
-    "category": "TECH",
-    "date": "2026-12-03T18:53:03.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-    "content": "<h2>概要</h2><p>The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 59,
-    "title": "Simulations reveal the likely fate of Mercury's ejected mantle",
-    "category": "SPACE",
-    "date": "2026-12-03T18:10:04.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at the University of Cambridge, the team's calculations suggest that collisions within the mantle ejected by the impact would have broken the material down into tiny dust grains, which were then swept out into space before they could fall back onto the planet.",
-    "content": "<h2>概要</h2><p>Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at the University of Cambridge, the team's calculations suggest that collisions within the mantle ejected by the impact would have broken the material down into tiny dust grains, which were then swept out into space before they could fall back onto the planet.</p><p><a href=\"https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html"
-  },
-  {
-    "id": 60,
-    "title": "Milky Way's gravity is quietly making 'hot Jupiters,' study finds",
-    "category": "SPACE",
-    "date": "2026-12-03T18:10:02.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the planets that drift between the stars, according to astronomers from Monash University and Australian Astronomical Optics, Macquarie University.",
-    "content": "<h2>概要</h2><p>The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the planets that drift between the stars, according to astronomers from Monash University and Australian Astronomical Optics, Macquarie University.</p><p><a href=\"https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html"
-  },
-  {
-    "id": 61,
-    "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-    "category": "SPACE",
-    "date": "2026-12-03T18:00:00.000Z",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
-    "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
-    "content": "<h2>概要</h2><p>For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]</p><p><a href=\"https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA",
-    "sourceUrl": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
-  },
-  {
-    "id": 62,
-    "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-    "category": "SPACE",
-    "date": "2026-12-03T18:00:00.000Z",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
-    "summary": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]",
-    "content": "<h2>概要</h2><p>For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five years […]</p><p><a href=\"https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
-  },
-  {
-    "id": 63,
-    "title": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
-    "category": "TECH",
-    "date": "2026-12-03T17:46:26.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "",
-    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "ZDNet",
-    "sourceUrl": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/"
-  },
-  {
-    "id": 64,
-    "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-    "category": "WORLD",
-    "date": "2026-12-03T17:34:54.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F07%2F69a9725345d6a4d4878bc6c43ae7%2Fayab.jpg",
-    "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-    "content": "<h2>概要</h2><p>Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.</p><p><a href=\"https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain"
-  },
-  {
-    "id": 65,
-    "title": " Winter stars seem brighter — but not for the reason you might think ",
-    "category": "SPACE",
-    "date": "2026-12-03T17:00:00.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/yBYXxu3D94EanGtUEUuRub-1920-80.jpg",
-    "summary": "The winter sky has a reputation for sparkling stars, but does it deserve it?",
-    "content": "<h2>概要</h2><p>The winter sky has a reputation for sparkling stars, but does it deserve it?</p><p><a href=\"https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/stargazing/winter-stars-seem-brighter-but-not-for-the-reason-you-might-think"
-  },
-  {
-    "id": 66,
+    "id": 77,
     "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
     "category": "WORLD",
     "date": "2026-12-03T16:13:15.000Z",
@@ -726,40 +847,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
   },
   {
-    "id": 67,
-    "title": "A Robot Just Assembled a Structure in Orbit—No Astronauts Required",
-    "category": "MYSTERY",
-    "date": "2026-12-03T15:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The demo offers a glimpse of a future in which radio antennas, habitats, and data centers are built in orbit, fueling a new space-based economy.\nThe post A Robot Just Assembled a Structure in Orbit—No Astronauts Required appeared first on SingularityHub.",
-    "content": "<h2>概要</h2><p>The demo offers a glimpse of a future in which radio antennas, habitats, and data centers are built in orbit, fueling a new space-based economy.\nThe post A Robot Just Assembled a Structure in Orbit—No Astronauts Required appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/03/a-robot-just-assembled-a-structure-in-orbit-no-astronauts-required/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Singularity Hub",
-    "sourceUrl": "https://singularityhub.com/2026/12/03/a-robot-just-assembled-a-structure-in-orbit-no-astronauts-required/"
-  },
-  {
-    "id": 68,
-    "title": "I tried 3 popular Linux tiling window managers – and found one anyone can use",
-    "category": "TECH",
-    "date": "2026-12-03T14:59:42.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "",
-    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "ZDNet",
-    "sourceUrl": "https://www.zdnet.com/tech/linux-tiling-window-manager-for-beginners-niri-i3-hyprland/"
-  },
-  {
-    "id": 69,
-    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-    "category": "WORLD",
-    "date": "2026-12-03T14:26:00.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7688x5125+0+0/resize/7688x5125!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F83%2F3f4f13ff4bc0bc0e75c4c41eb23f%2Fap26337441754642.jpg",
-    "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.",
-    "content": "<h2>概要</h2><p>The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of fairness.</p><p><a href=\"https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
-  },
-  {
-    "id": 70,
+    "id": 78,
     "title": "Hera’s asteroid shows its crater face",
     "category": "SPACE",
     "date": "2026-12-03T14:02:49.000Z",
@@ -770,106 +858,51 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2"
   },
   {
-    "id": 71,
-    "title": "Rethinking governance for AI at scale",
-    "category": "TECH",
-    "date": "2026-12-03T14:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
-    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-    "content": "<h2>概要</h2><p>The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-  },
-  {
-    "id": 72,
-    "title": "Building for two complementary modes of AI work",
-    "category": "TECH",
-    "date": "2026-12-03T14:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
-    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-    "content": "<h2>概要</h2><p>To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-  },
-  {
-    "id": 73,
-    "title": "Rethinking governance for AI at scale",
-    "category": "TECH",
-    "date": "2026-12-03T14:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
-    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-    "content": "<h2>概要</h2><p>The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
-  },
-  {
-    "id": 74,
-    "title": "Building for two complementary modes of AI work",
-    "category": "TECH",
-    "date": "2026-12-03T14:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
-    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-    "content": "<h2>概要</h2><p>To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
-  },
-  {
-    "id": 75,
-    "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
-    "category": "TECH",
-    "date": "2026-12-03T14:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "",
-    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "ZDNet",
-    "sourceUrl": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/"
-  },
-  {
-    "id": 76,
-    "title": "The Download: A renewables power couple and encryption alarm bells",
-    "category": "TECH",
-    "date": "2026-12-03T13:10:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
-    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
-  },
-  {
-    "id": 77,
-    "title": "The Download: A renewables power couple and encryption alarm bells",
-    "category": "TECH",
-    "date": "2026-12-03T13:10:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/05/Hatch_2.jpg?w=840",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…",
-    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/"
-  },
-  {
-    "id": 78,
-    "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-    "category": "WORLD",
-    "date": "2026-12-03T12:24:02.000Z",
-    "image": "undefined",
-    "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.",
-    "content": "<h2>概要</h2><p>The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an interview with NPR.</p><p><a href=\"https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
-  },
-  {
     "id": 79,
-    "title": "Greek astronaut shoots for the stars with first space foray",
-    "category": "SPACE",
-    "date": "2026-12-03T11:00:01.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "When he was little, the man destined to become Greece's first astronaut would ask his parents to wake him at night so he wouldn't miss shooting stars over the family home.",
-    "content": "<h2>概要</h2><p>When he was little, the man destined to become Greece's first astronaut would ask his parents to wake him at night so he wouldn't miss shooting stars over the family home.</p><p><a href=\"https://phys.org/news/2026-12-greek-astronaut-stars-space-foray.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-greek-astronaut-stars-space-foray.html"
+    "title": "Rethinking governance for AI at scale",
+    "category": "TECH",
+    "date": "2026-12-03T14:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+    "content": "<h2>概要</h2><p>The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
   },
   {
     "id": 80,
+    "title": "Building for two complementary modes of AI work",
+    "category": "TECH",
+    "date": "2026-12-03T14:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+    "content": "<h2>概要</h2><p>To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+  },
+  {
+    "id": 81,
+    "title": "Rethinking governance for AI at scale",
+    "category": "TECH",
+    "date": "2026-12-03T14:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
+    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+    "content": "<h2>概要</h2><p>The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+  },
+  {
+    "id": 82,
+    "title": "Building for two complementary modes of AI work",
+    "category": "TECH",
+    "date": "2026-12-03T14:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
+    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+    "content": "<h2>概要</h2><p>To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…</p><p><a href=\"https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+  },
+  {
+    "id": 83,
     "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
     "category": "WORLD",
     "date": "2026-12-03T05:00:42.000Z",
@@ -880,7 +913,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles"
   },
   {
-    "id": 81,
+    "id": 84,
     "title": "Exploring the “quality of life” factor in drug development",
     "category": "TECH",
     "date": "2026-12-03T05:00:00.000Z",
@@ -891,7 +924,7 @@
     "sourceUrl": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203"
   },
   {
-    "id": 82,
+    "id": 85,
     "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
     "category": "WORLD",
     "date": "2026-12-03T00:01:35.000Z",
@@ -902,18 +935,7 @@
     "sourceUrl": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year"
   },
   {
-    "id": 83,
-    "title": "AI isn’t killing entry-level jobs – it’s changing what employers want",
-    "category": "TECH",
-    "date": "2026-12-02T20:52:30.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "",
-    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "ZDNet",
-    "sourceUrl": "https://www.zdnet.com/innovation/ai-entry-level-jobs-impact-hiring/"
-  },
-  {
-    "id": 84,
+    "id": 86,
     "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
     "category": "TECH",
     "date": "2026-12-02T19:00:00.000Z",
@@ -924,7 +946,7 @@
     "sourceUrl": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202"
   },
   {
-    "id": 85,
+    "id": 87,
     "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
     "category": "TECH",
     "date": "2026-12-02T19:00:00.000Z",
@@ -933,28 +955,6 @@
     "content": "<h2>概要</h2><p>A new formulation improves the viability of therapeutic bacteria that could restore balance to the vaginal microbiome, reducing the risk of STIs and preterm birth.</p><p><a href=\"https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "MIT News Engineering",
     "sourceUrl": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202"
-  },
-  {
-    "id": 86,
-    "title": "How renewables can work together for cheaper power",
-    "category": "TECH",
-    "date": "2026-12-02T17:01:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
-    "content": "<h2>概要</h2><p>A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…</p><p><a href=\"https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
-  },
-  {
-    "id": 87,
-    "title": "How renewables can work together for cheaper power",
-    "category": "TECH",
-    "date": "2026-12-02T17:01:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…",
-    "content": "<h2>概要</h2><p>A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are…</p><p><a href=\"https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/"
   },
   {
     "id": 88,
@@ -991,28 +991,6 @@
   },
   {
     "id": 91,
-    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-    "category": "TECH",
-    "date": "2026-12-02T13:10:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/North_Pole_Expedition_MIT_Tech_Rev_TimK_002top.jpg?w=840",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
-    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…</p><p><a href=\"https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
-  },
-  {
-    "id": 92,
-    "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-    "category": "TECH",
-    "date": "2026-12-02T13:10:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/North_Pole_Expedition_MIT_Tech_Rev_TimK_002top.jpg?w=840",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…",
-    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that…</p><p><a href=\"https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
-  },
-  {
-    "id": 93,
     "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
     "category": "SPACE",
     "date": "2026-12-02T09:00:00.000Z",
@@ -1023,18 +1001,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
   },
   {
-    "id": 94,
-    "title": "Mini Brains Took a Trip to Space. They Came Back Carrying Clues About Alzheimer’s.",
-    "category": "MYSTERY",
-    "date": "2026-12-01T21:44:53.000Z",
-    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Forty days in space changed toxic protein buildup and cell metabolism. The effects varied wildly with each organoid's genetics.\nThe post Mini Brains Took a Trip to Space. They Came Back Carrying Clues About Alzheimer’s. appeared first on SingularityHub.",
-    "content": "<h2>概要</h2><p>Forty days in space changed toxic protein buildup and cell metabolism. The effects varied wildly with each organoid's genetics.\nThe post Mini Brains Took a Trip to Space. They Came Back Carrying Clues About Alzheimer’s. appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/01/mini-brains-took-a-trip-to-space-they-came-back-carrying-clues-about-alzheimers/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Singularity Hub",
-    "sourceUrl": "https://singularityhub.com/2026/12/01/mini-brains-took-a-trip-to-space-they-came-back-carrying-clues-about-alzheimers/"
-  },
-  {
-    "id": 95,
+    "id": 92,
     "title": "A new form of memory helps robots learn complex skills",
     "category": "TECH",
     "date": "2026-12-01T21:35:00.000Z",
@@ -1045,7 +1012,7 @@
     "sourceUrl": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
   },
   {
-    "id": 96,
+    "id": 93,
     "title": "An unexpected player in the response to low oxygen",
     "category": "SCIENCE",
     "date": "2026-12-01T21:00:00.000Z",
@@ -1056,7 +1023,7 @@
     "sourceUrl": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201"
   },
   {
-    "id": 97,
+    "id": 94,
     "title": "Hera Assemble! 10 ways we made ESA&#039;s asteroid mission",
     "category": "SPACE",
     "date": "2026-12-01T14:23:26.000Z",
@@ -1067,7 +1034,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-assemble-10-ways-we-made-esa-s-asteroid-mission"
   },
   {
-    "id": 98,
+    "id": 95,
     "title": "New study improves error correction in quantum systems",
     "category": "TECH",
     "date": "2026-12-01T05:00:00.000Z",
@@ -1078,18 +1045,7 @@
     "sourceUrl": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201"
   },
   {
-    "id": 99,
-    "title": "Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk",
-    "category": "MYSTERY",
-    "date": "2026-11-30T21:08:55.000Z",
-    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The work could help explain how animals move so deftly and, in turn, prove useful for engineers designing robots.\nThe post Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk appeared first on SingularityHub.",
-    "content": "<h2>概要</h2><p>The work could help explain how animals move so deftly and, in turn, prove useful for engineers designing robots.\nThe post Scientists Wired a Digital Fruit Fly Brain to a Body and Took It for a Walk appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Singularity Hub",
-    "sourceUrl": "https://singularityhub.com/2026/11/30/scientists-wired-a-digital-fruit-fly-brain-to-a-body-and-took-it-for-a-walk/"
-  },
-  {
-    "id": 100,
+    "id": 96,
     "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
     "category": "SCIENCE",
     "date": "2026-11-30T21:00:00.000Z",
@@ -1100,7 +1056,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130"
   },
   {
-    "id": 101,
+    "id": 97,
     "title": "Sound intuition",
     "category": "SCIENCE",
     "date": "2026-11-30T21:00:00.000Z",
@@ -1111,29 +1067,7 @@
     "sourceUrl": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130"
   },
   {
-    "id": 102,
-    "title": "A New Way to Extract Oxygen From Lunar Soil Could Support Bases on the Moon",
-    "category": "MYSTERY",
-    "date": "2026-11-27T15:00:00.000Z",
-    "image": "https://counter.theconversation.com/content/295600/count.gif?distributor=republish-lightbox-advanced",
-    "summary": "A common technique used to make computer chips could to liberate oxygen from regolith with less energy.\nThe post A New Way to Extract Oxygen From Lunar Soil Could Support Bases on the Moon appeared first on SingularityHub.",
-    "content": "<h2>概要</h2><p>A common technique used to make computer chips could to liberate oxygen from regolith with less energy.\nThe post A New Way to Extract Oxygen From Lunar Soil Could Support Bases on the Moon appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/11/27/a-new-way-to-extract-oxygen-from-lunar-soil-could-support-bases-on-the-moon/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Singularity Hub",
-    "sourceUrl": "https://singularityhub.com/2026/11/27/a-new-way-to-extract-oxygen-from-lunar-soil-could-support-bases-on-the-moon/"
-  },
-  {
-    "id": 103,
-    "title": "Scientists Gave AI a ‘Stroke’ to Map Its Language Circuits",
-    "category": "MYSTERY",
-    "date": "2026-11-26T15:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Deliberately damaged large language models showed speech problems similar to stroke patients.\nThe post Scientists Gave AI a ‘Stroke’ to Map Its Language Circuits appeared first on SingularityHub.",
-    "content": "<h2>概要</h2><p>Deliberately damaged large language models showed speech problems similar to stroke patients.\nThe post Scientists Gave AI a ‘Stroke’ to Map Its Language Circuits appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/11/26/scientists-gave-ai-a-stroke-to-map-its-language-circuits/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Singularity Hub",
-    "sourceUrl": "https://singularityhub.com/2026/11/26/scientists-gave-ai-a-stroke-to-map-its-language-circuits/"
-  },
-  {
-    "id": 104,
+    "id": 98,
     "title": "Ozone hole one of the largest in decades",
     "category": "SPACE",
     "date": "2026-11-26T13:00:00.000Z",
@@ -1144,7 +1078,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/copernicus/sentinel-5p/ozone-hole-one-of-the-largest-in-decades"
   },
   {
-    "id": 105,
+    "id": 99,
     "title": "Many languages, one common neural code",
     "category": "SCIENCE",
     "date": "2026-11-23T21:15:00.000Z",
@@ -1153,5 +1087,16 @@
     "content": "<h2>概要</h2><p>Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.</p><p><a href=\"https://news.mit.edu/2026/many-languages-one-common-neural-code-1123\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "MIT News Science",
     "sourceUrl": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123"
+  },
+  {
+    "id": 100,
+    "title": "You can thank your your Amazon delivery drivers with $5 tips at no cost to you – here’s how",
+    "category": "TECH",
+    "date": "2022-12-08T19:18:13.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "",
+    "content": "<h2>概要</h2><p></p><p><a href=\"https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "ZDNet",
+    "sourceUrl": "https://www.zdnet.com/article/how-to-tip-your-amazon-delivery-driver/"
   }
 ]
