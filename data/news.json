@@ -1,72 +1,622 @@
 [
   {
     "id": 1,
-    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-    "category": "BUSINESS",
-    "date": "2026-12-22T00:01:13.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-    "content": "<h2>概要</h2><p>Many relationships start at work, despite there being a host of emotional and professional risks.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
+    "title": "New, experimental high-tide flooding outlook predicts up to 6 months ahead",
+    "category": "SCIENCE",
+    "date": "2026-12-22T13:40:04.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "High tide flooding—sometimes called \"sunny day flooding\"—periodically inundates coastal areas, often without storms. Coastal communities need accurate forecasts to anticipate short-term impacts like road closures and storm drain overflows.",
+    "content": "<h2>概要</h2><p>High tide flooding—sometimes called \"sunny day flooding\"—periodically inundates coastal areas, often without storms. Coastal communities need accurate forecasts to anticipate short-term impacts like road closures and storm drain overflows.</p><p><a href=\"https://phys.org/news/2026-12-experimental-high-tide-outlook-months.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-experimental-high-tide-outlook-months.html"
   },
   {
     "id": 2,
-    "title": "Oman's wild olives reveal valuable genetic resources beyond the Mediterranean",
+    "title": "Evolution does not always solve the biggest problem first",
     "category": "SCIENCE",
-    "date": "2026-12-22T00:00:04.000Z",
+    "date": "2026-12-22T13:40:01.000Z",
     "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Wild olive trees (Olea europaea subsp. cuspidata) growing in Oman's mountainous regions represent valuable genetic resources that remain underrepresented in global olive research, which has traditionally focused on the Mediterranean region.",
-    "content": "<h2>概要</h2><p>Wild olive trees (Olea europaea subsp. cuspidata) growing in Oman's mountainous regions represent valuable genetic resources that remain underrepresented in global olive research, which has traditionally focused on the Mediterranean region.</p><p><a href=\"https://phys.org/news/2026-12-oman-wild-olives-reveal-valuable.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "summary": "In nature, organisms rarely face just one environmental challenge at a time. But what happens when they must adapt to several challenges simultaneously? A new study by researchers at Stockholm University and their collaborators, published in Nature Ecology & Evolution, reveals that evolution does not necessarily tackle the most severe challenge first. Instead, the genetic solutions available to organisms can determine the order in which they adapt.",
+    "content": "<h2>概要</h2><p>In nature, organisms rarely face just one environmental challenge at a time. But what happens when they must adapt to several challenges simultaneously? A new study by researchers at Stockholm University and their collaborators, published in Nature Ecology & Evolution, reveals that evolution does not necessarily tackle the most severe challenge first. Instead, the genetic solutions available to organisms can determine the order in which they adapt.</p><p><a href=\"https://phys.org/news/2026-12-evolution-biggest-problem.html\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-oman-wild-olives-reveal-valuable.html"
+    "sourceUrl": "https://phys.org/news/2026-12-evolution-biggest-problem.html"
   },
   {
     "id": 3,
-    "title": "A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment",
-    "category": "SCIENCE",
-    "date": "2026-12-22T00:00:02.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Researchers at the Technical University of Munich (TUM) have developed a new platform for detecting biomarkers without specialized equipment. The lab is a thin glass capillary in which tiny reaction chambers form. In these chambers, the researchers reliably detected biomarkers of inflammation and heart failure at low concentrations. The findings are reported in Lab on a Chip.",
-    "content": "<h2>概要</h2><p>Researchers at the Technical University of Munich (TUM) have developed a new platform for detecting biomarkers without specialized equipment. The lab is a thin glass capillary in which tiny reaction chambers form. In these chambers, the researchers reliably detected biomarkers of inflammation and heart failure at low concentrations. The findings are reported in Lab on a Chip.</p><p><a href=\"https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html"
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "category": "TECH",
+    "date": "2026-12-22T13:27:18.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nHere's what it said:\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources cited by AI answer engines, and that most websites were never built to handle this scenario.\nHere's what it said:\nFor twenty-five years, the contract between websites and crawlers was simple: a bot indexes your HTML, ranks it against competitors, and hands a human ten blu …\n\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
   },
   {
     "id": 4,
-    "title": "An advance in electric ammonia production could help cut fertilizer emissions",
+    "title": "Approaches to supporting student success among nontraditional learners",
     "category": "SCIENCE",
-    "date": "2026-12-21T23:40:04.000Z",
+    "date": "2026-12-22T13:20:02.000Z",
     "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4% of the world's energy and accounts for about 2% of global greenhouse gas emissions every year.",
-    "content": "<h2>概要</h2><p>Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4% of the world's energy and accounts for about 2% of global greenhouse gas emissions every year.</p><p><a href=\"https://phys.org/news/2026-12-advance-electric-ammonia-production-fertilizer.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "summary": "University of Phoenix College of Doctoral Studies researchers Jessica Sylvester and Melinda Kulick have published a peer-reviewed study examining how student persistence and retention are understood and supported in online higher education. Published in Online Learning, the study positions persistence and retention as a shared responsibility between students and institutions.",
+    "content": "<h2>概要</h2><p>University of Phoenix College of Doctoral Studies researchers Jessica Sylvester and Melinda Kulick have published a peer-reviewed study examining how student persistence and retention are understood and supported in online higher education. Published in Online Learning, the study positions persistence and retention as a shared responsibility between students and institutions.</p><p><a href=\"https://phys.org/news/2026-12-approaches-student-success-nontraditional-learners.html\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-advance-electric-ammonia-production-fertilizer.html"
+    "sourceUrl": "https://phys.org/news/2026-12-approaches-student-success-nontraditional-learners.html"
   },
   {
     "id": 5,
-    "title": "Silicone oil may influence how reliably disposable sensors detect antibiotics",
-    "category": "SCIENCE",
-    "date": "2026-12-21T23:40:01.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Vancomycin is an antibiotic used to treat a range of serious bacterial infections, including those caused by methicillin-resistant Staphylococcus aureus. It is important to monitor the levels of vancomycin in the body, as too little may be ineffective in treating the infection, while too much can increase the risk of kidney damage. The problem with measuring vancomycin in blood is that it can require special equipment, sample preparation and skilled personnel. Researchers are therefore looking at simpler methods of detection.",
-    "content": "<h2>概要</h2><p>Vancomycin is an antibiotic used to treat a range of serious bacterial infections, including those caused by methicillin-resistant Staphylococcus aureus. It is important to monitor the levels of vancomycin in the body, as too little may be ineffective in treating the infection, while too much can increase the risk of kidney damage. The problem with measuring vancomycin in blood is that it can require special equipment, sample preparation and skilled personnel. Researchers are therefore looking at simpler methods of detection.</p><p><a href=\"https://phys.org/news/2026-12-silicone-oil-reliably-disposable-sensors.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-silicone-oil-reliably-disposable-sensors.html"
+    "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+    "category": "WORLD",
+    "date": "2026-12-22T13:19:50.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
+    "summary": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+    "content": "<h2>概要</h2><p>Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.</p><p><a href=\"https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
   },
   {
     "id": 6,
-    "title": "NASA Odyssey's final images of Mars show cratered landscape",
-    "category": "SCIENCE",
-    "date": "2026-12-21T23:20:03.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "For 25 years, NASA's 2001 Mars Odyssey orbiter mapped the ice, chemical makeup and elements of the Red Planet's surface, providing data that scientists still use today when looking for potential landing sites. Odyssey's mission at Mars came to an end on Dec. 7, when the spacecraft's propellant tanks indicated it was almost out of fuel.",
-    "content": "<h2>概要</h2><p>For 25 years, NASA's 2001 Mars Odyssey orbiter mapped the ice, chemical makeup and elements of the Red Planet's surface, providing data that scientists still use today when looking for potential landing sites. Odyssey's mission at Mars came to an end on Dec. 7, when the spacecraft's propellant tanks indicated it was almost out of fuel.</p><p><a href=\"https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org",
-    "sourceUrl": "https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html"
+    "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
+    "category": "WORLD",
+    "date": "2026-12-22T13:13:23.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4061x2697+0+0/resize/4061x2697!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F7a%2Fc3809a5f4f5f953984a7474f77cc%2Fap26356021739775.jpg",
+    "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
+    "content": "<h2>概要</h2><p>The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.</p><p><a href=\"https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027"
   },
   {
     "id": 7,
+    "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+    "category": "WORLD",
+    "date": "2026-12-22T13:10:33.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6292x4195+0+0/resize/6292x4195!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F5b%2F9ba0dd374061ab1dd4bf729cd192%2Fap26356015437995.jpg",
+    "summary": "Officials believe the hackers seek financial gain, not widespread disruption.",
+    "content": "<h2>概要</h2><p>Officials believe the hackers seek financial gain, not widespread disruption.</p><p><a href=\"https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
+  },
+  {
+    "id": 8,
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "category": "TECH",
+    "date": "2026-12-22T13:10:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
+    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…</p><p><a href=\"https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+  },
+  {
+    "id": 9,
+    "title": "The Download: The year’s worst tech and biology’s AI reckoning",
+    "category": "TECH",
+    "date": "2026-12-22T13:10:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2025/12/MIT-TR-TR102026-Thumbnail-Centered-1.jpg?w=840",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…",
+    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is…</p><p><a href=\"https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/"
+  },
+  {
+    "id": 10,
+    "title": "Xbox is down, stopping users from signing in and playing games",
+    "category": "TECH",
+    "date": "2026-12-22T13:07:33.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most recent update, engineers are currently working to bring systems back online.\n\"We're aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account said on X. \"Thank you for your patience.\"\nSome of the issues r …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>Xbox Live is currently experiencing a \"major\" outage that's leaving players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue is impacting users globally. According to Xbox's most recent update, engineers are currently working to bring systems back online.\n\"We're aware some players may be having trouble with signing in to XBOX Live. Our team is investigating and working to get things back to normal as soon as possible,\" the Xbox Support account said on X. \"Thank you for your patience.\"\nSome of the issues r …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues"
+  },
+  {
+    "id": 11,
+    "title": "Hotter and cooler temperatures determine when trees leaf and bloom",
+    "category": "SCIENCE",
+    "date": "2026-12-22T13:00:08.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Deidre Jaeger biked around Boulder every spring for three years to document when crabapple trees bloomed in different areas of the city. Her research in tree phenology, the timing of biological events that happen each year, like leaves sprouting or flowers blooming, was inspired by her own experience exploring the city on two wheels.",
+    "content": "<h2>概要</h2><p>Deidre Jaeger biked around Boulder every spring for three years to document when crabapple trees bloomed in different areas of the city. Her research in tree phenology, the timing of biological events that happen each year, like leaves sprouting or flowers blooming, was inspired by her own experience exploring the city on two wheels.</p><p><a href=\"https://phys.org/news/2026-12-hotter-cooler-temperatures-trees-leaf.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-hotter-cooler-temperatures-trees-leaf.html"
+  },
+  {
+    "id": 12,
+    "title": "Euclid spots 10 possible new stellar streams in the Milky Way halo",
+    "category": "SCIENCE",
+    "date": "2026-12-22T13:00:06.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. Astronomers have identified 10 new candidate stellar streams in the Milky Way's halo using data from the Euclid space telescope. These are thought to be remnants of globular clusters and dwarf galaxies torn apart by the Milky Way's gravity. The paper was posted to the arXiv preprint server on Dec. 8.",
+    "content": "<h2>概要</h2><p>When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. Astronomers have identified 10 new candidate stellar streams in the Milky Way's halo using data from the Euclid space telescope. These are thought to be remnants of globular clusters and dwarf galaxies torn apart by the Milky Way's gravity. The paper was posted to the arXiv preprint server on Dec. 8.</p><p><a href=\"https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org",
+    "sourceUrl": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html"
+  },
+  {
+    "id": 13,
+    "title": "Euclid spots 10 possible new stellar streams in the Milky Way halo",
+    "category": "SPACE",
+    "date": "2026-12-22T13:00:06.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. Astronomers have identified 10 new candidate stellar streams in the Milky Way's halo using data from the Euclid space telescope. These are thought to be remnants of globular clusters and dwarf galaxies torn apart by the Milky Way's gravity. The paper was posted to the arXiv preprint server on Dec. 8.",
+    "content": "<h2>概要</h2><p>When a small galaxy or a globular cluster of stars orbits a large galaxy, the larger galaxy's gravity slowly pulls the smaller object apart, and its stars get strung out into a long, thin trail called a stellar stream. Astronomers have identified 10 new candidate stellar streams in the Milky Way's halo using data from the Euclid space telescope. These are thought to be remnants of globular clusters and dwarf galaxies torn apart by the Milky Way's gravity. The paper was posted to the arXiv preprint server on Dec. 8.</p><p><a href=\"https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-euclid-stellar-streams-milky-halo.html"
+  },
+  {
+    "id": 14,
+    "title": "The Arc browser is dead. It’s also everywhere",
+    "category": "TECH",
+    "date": "2026-12-22T13:00:00.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25631539/STK283_ARC_BROWSER.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made it. Second, there weren't many of those people, and there probably never would be.\nAt its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company's CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product, another browser called Dia, and putting …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made it. Second, there weren't many of those people, and there probably never would be.\nAt its apex, Arc had more than a million weekly active users, says Josh Miller, The Browser Company's CEO. The numbers were growing fastest in 2024, just before the company announced it was pivoting to a new product, another browser called Dia, and putting …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy"
+  },
+  {
+    "id": 15,
+    "title": " This newly discovered ancient star is a mysterious Christmas present for astronomers ",
+    "category": "SPACE",
+    "date": "2026-12-22T13:00:00.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/XEwP5QbJBhnDN2WVe9Dik6-1920-80.png",
+    "summary": "Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.",
+    "content": "<h2>概要</h2><p>Astronomers have been given a mystery Christmas present to unwrap, in the form of a newly detected ancient star that could reveal how the first stars were born and how the universe evolved.</p><p><a href=\"https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/astronomy/stars/this-newly-discovered-ancient-star-is-a-mysterious-christmas-present-for-astronomers"
+  },
+  {
+    "id": 16,
+    "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+    "category": "WORLD",
+    "date": "2026-12-22T12:57:35.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+    "content": "<h2>概要</h2><p>Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".</p><p><a href=\"https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 17,
+    "title": "Iran blames US for deadly drone strike in Iraq",
+    "category": "WORLD",
+    "date": "2026-12-22T12:47:13.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
+    "content": "<h2>概要</h2><p>The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 18,
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "category": "WORLD",
+    "date": "2026-12-22T12:47:12.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "content": "<h2>概要</h2><p>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 19,
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "category": "BUSINESS",
+    "date": "2026-12-22T12:47:12.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+    "content": "<h2>概要</h2><p>China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 20,
+    "title": "Major Xbox outage stops some gamers from logging in and playing games",
+    "category": "TECH",
+    "date": "2026-12-22T12:44:31.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+    "content": "<h2>概要</h2><p>Xbox said it was investigating and \"working to get things back to normal as soon as possible\".</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 21,
+    "title": "The danger in Surprise",
+    "category": "TECH",
+    "date": "2026-12-22T12:30:00.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning to convert a 418,400-square-foot warehouse on the outskirts of town into a 1,500-bed immigrant detention facility. \"It's very hard to shut up student council kids,\" she told me, but everyone went silent.\nOvers knew the warehouse well; she walked past it every day on her way to school. The two buildings were only a little over a  …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Security was planning to convert a 418,400-square-foot warehouse on the outskirts of town into a 1,500-bed immigrant detention facility. \"It's very hard to shut up student council kids,\" she told me, but everyone went silent.\nOvers knew the warehouse well; she walked past it every day on her way to school. The two buildings were only a little over a  …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse"
+  },
+  {
+    "id": 22,
+    "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
+    "category": "TECH",
+    "date": "2026-12-22T12:30:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.",
+    "content": "<h2>概要</h2><p>Whether you need a portable, around-the-house entertainment center or a full-on laptop replacement, these are the best Android tablets.</p><p><a href=\"https://www.wired.com/story/the-best-android-tablets/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/the-best-android-tablets/"
+  },
+  {
+    "id": 23,
+    "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+    "category": "WORLD",
+    "date": "2026-12-22T12:16:06.000Z",
+    "image": "undefined",
+    "summary": "The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.",
+    "content": "<h2>概要</h2><p>The 119th Congress, in many ways, fell short of Republicans' expectations. And, Trump wants to include stay-at-home parents of working spouses in a program meant for low-income working families.</p><p><a href=\"https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents"
+  },
+  {
+    "id": 24,
+    "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+    "category": "WORLD",
+    "date": "2026-12-22T12:11:00.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
+    "content": "<h2>概要</h2><p>Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 25,
+    "title": "The smart home in 2026 was all talk",
+    "category": "TECH",
+    "date": "2026-12-22T12:00:00.000Z",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+    "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the state of smart home voice assistants in a nutshell: They've gotten chattier and better at understanding what we say, but they still don't really understand our homes.\nI spent 2026 testing Alexa Plus, Gemini for Home, and Siri AI in my smart home. This new breed of generative AI-powered assistants, which arrived in millions of homes this …\nRead the full story at The Verge.",
+    "content": "<h2>概要</h2><p>Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the state of smart home voice assistants in a nutshell: They've gotten chattier and better at understanding what we say, but they still don't really understand our homes.\nI spent 2026 testing Alexa Plus, Gemini for Home, and Siri AI in my smart home. This new breed of generative AI-powered assistants, which arrived in millions of homes this …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Verge",
+    "sourceUrl": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk"
+  },
+  {
+    "id": 26,
+    "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
+    "category": "TECH",
+    "date": "2026-12-22T12:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.",
+    "content": "<h2>概要</h2><p>Once you get used to a heated seat, auto-flush, and a kick-to-open lid, going back to a regular toilet is a bummer.</p><p><a href=\"https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/"
+  },
+  {
+    "id": 27,
+    "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+    "category": "TECH",
+    "date": "2026-12-22T11:56:42.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+    "content": "<h2>概要</h2><p>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 28,
+    "title": "Roblox sued for 'empty promises' over child safety",
+    "category": "BUSINESS",
+    "date": "2026-12-22T11:56:42.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+    "content": "<h2>概要</h2><p>The US federal agency is accusing the gaming platform of prioritising revenue over child safety.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 29,
+    "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
+    "category": "TECH",
+    "date": "2026-12-22T11:30:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.",
+    "content": "<h2>概要</h2><p>Free charging at the office can be a nice perk. But if you abuse it, you may face the passive-aggressive wrath of your coworkers.</p><p><a href=\"https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/"
+  },
+  {
+    "id": 30,
+    "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+    "category": "TECH",
+    "date": "2026-12-22T11:15:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.",
+    "content": "<h2>概要</h2><p>A judge has temporarily blocked the government from dumping more internal USAID records online—but lawyers in related cases say what’s already been released undermines government claims.</p><p><a href=\"https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/"
+  },
+  {
+    "id": 31,
+    "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+    "category": "TECH",
+    "date": "2026-12-22T11:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.",
+    "content": "<h2>概要</h2><p>The far-right movement suffered serious blows in 2026. Rather than slink away, they’re resurrecting an old standby that inspired Trumpism in the first place.</p><p><a href=\"https://www.wired.com/story/expired-tired-wired-far-right-2027/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Wired",
+    "sourceUrl": "https://www.wired.com/story/expired-tired-wired-far-right-2027/"
+  },
+  {
+    "id": 32,
+    "title": " SpaceX will try to recover Starship upper stage today, wrapping up epic double-catch Flight 16: Watch it live ",
+    "category": "SPACE",
+    "date": "2026-12-22T11:00:00.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/o3LMm9U3zJFcvCQ8dFvajk-1920-80.jpg",
+    "summary": "SpaceX will attempt to finish off the historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how to watch it live.",
+    "content": "<h2>概要</h2><p>SpaceX will attempt to finish off the historic double-catch Starship Flight 16 with the recovery of the vehicle's Ship upper stage today. Here's how to watch it live.</p><p><a href=\"https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"
+  },
+  {
+    "id": 33,
+    "title": "UK government borrows less than expected in November",
+    "category": "BUSINESS",
+    "date": "2026-12-22T10:32:49.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+    "content": "<h2>概要</h2><p>Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 34,
+    "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+    "category": "BUSINESS",
+    "date": "2026-12-22T10:12:07.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+    "content": "<h2>概要</h2><p>Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 35,
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "category": "TECH",
+    "date": "2026-12-22T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+    "content": "<h2>概要</h2><p>A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.</p><p><a href=\"https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT News",
+    "sourceUrl": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+  },
+  {
+    "id": 36,
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "category": "TECH",
+    "date": "2026-12-22T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+    "content": "<h2>概要</h2><p>A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.</p><p><a href=\"https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT News Engineering",
+    "sourceUrl": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+  },
+  {
+    "id": 37,
+    "title": "AI in science: 5 existential questions, answered",
+    "category": "TECH",
+    "date": "2026-12-22T10:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+    "content": "<h2>概要</h2><p>The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…</p><p><a href=\"https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+  },
+  {
+    "id": 38,
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "category": "TECH",
+    "date": "2026-12-22T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.    Before we dive into whatever 2027 may hold,…",
+    "content": "<h2>概要</h2><p>As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.    Before we dive into whatever 2027 may hold,…</p><p><a href=\"https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
+  },
+  {
+    "id": 39,
+    "title": "AI in science: 5 existential questions, answered",
+    "category": "TECH",
+    "date": "2026-12-22T10:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/rosenfeld.png",
+    "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
+    "content": "<h2>概要</h2><p>The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…</p><p><a href=\"https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+  },
+  {
+    "id": 40,
+    "title": "MIT Technology Review’s most popular stories of 2026",
+    "category": "TECH",
+    "date": "2026-12-22T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.    Before we dive into whatever 2027 may hold,…",
+    "content": "<h2>概要</h2><p>As a newsroom covering emerging technology, we were relentlessly busy in 2026. We published magazine issues on innovation, crime, nature, engineering, kids, and impossible ideas. We hosted 13 exclusive virtual conversations with reporters and editors in our subscriber-only series, Roundtables, and hosted two events on MIT’s campus.    Before we dive into whatever 2027 may hold,…</p><p><a href=\"https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/22/1154348/mit-technology-reviews-most-popular-stories-2026/"
+  },
+  {
+    "id": 41,
+    "title": "Extended Hera mission will go to unknown asteroid",
+    "category": "SPACE",
+    "date": "2026-12-22T09:59:14.000Z",
+    "image": "https://media.esa.int/global/public/common/misc/2026/12/2-hera-360-v2-ezgif-com-optimize.gif",
+    "summary": "The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. \nAfter an 11-month trip into the inner Asteroid Belt, the spacecraft will perform a flyby of the 12-km-diameter asteroid Benguella on 8 May 2028, about which almost nothing is known.",
+    "content": "<h2>概要</h2><p>The European Space Agency’s Hera mission for planetary defence will go on to visit a third asteroid once its current exploration of the Didymos and Dimorphos binary system comes to an end next year. \nAfter an 11-month trip into the inner Asteroid Belt, the spacecraft will perform a flyby of the 12-km-diameter asteroid Benguella on 8 May 2028, about which almost nothing is known.</p><p><a href=\"https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "ESA Top News",
+    "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid"
+  },
+  {
+    "id": 42,
+    "title": "Artemis solar wing controller tested in Europe",
+    "category": "SPACE",
+    "date": "2026-12-22T08:58:32.000Z",
+    "image": "https://media.esa.int/global/public/common/misc/2026/12/403230/image-thumb__403230__fit_large/21-12-26%20ESM%20SADA%20testing%20ESTEC%20high-res-3az-9052.071190cb.webp",
+    "summary": "The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.",
+    "content": "<h2>概要</h2><p>The technology responsible for moving the European Service Module’s solar arrays that power NASA’s Orion spacecraft was recently tested at ESTEC, ESA’s technical centre in the Netherlands.</p><p><a href=\"https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "ESA Top News",
+    "sourceUrl": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe"
+  },
+  {
+    "id": 43,
+    "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
+    "category": "SPACE",
+    "date": "2026-12-22T07:23:27.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.",
+    "content": "<h2>概要</h2><p>SpaceX's enormous Starship blasted into orbit Monday with Elon Musk closer than ever to achieving a double catch back at the launch pad for the first time.</p><p><a href=\"https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Phys.org Space",
+    "sourceUrl": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html"
+  },
+  {
+    "id": 44,
+    "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+    "category": "WORLD",
+    "date": "2026-12-22T06:00:17.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+    "content": "<h2>概要</h2><p>Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 45,
+    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+    "category": "SPACE",
+    "date": "2026-12-22T05:05:00.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+  },
+  {
+    "id": 46,
+    "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+    "category": "SPACE",
+    "date": "2026-12-22T05:05:00.000Z",
+    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
+    "summary": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+  },
+  {
+    "id": 47,
+    "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+    "category": "WORLD",
+    "date": "2026-12-22T05:00:56.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence\nThousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.\nAt a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.\n Continue reading...",
+    "content": "<h2>概要</h2><p>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence\nThousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.\nAt a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.\n Continue reading...</p><p><a href=\"https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "The Guardian World",
+    "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+  },
+  {
+    "id": 48,
+    "title": "Study: Raising flood insurance subsidies for homeowners would save the government money ",
+    "category": "TECH",
+    "date": "2026-12-22T05:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The move would reduce post-flood FEMA payouts, economists say.",
+    "content": "<h2>概要</h2><p>The move would reduce post-flood FEMA payouts, economists say.</p><p><a href=\"https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT News",
+    "sourceUrl": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222"
+  },
+  {
+    "id": 49,
+    "title": "Creating flexible electronic devices to save lives",
+    "category": "TECH",
+    "date": "2026-12-22T05:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Associate Professor Canan Dagdeviren designs stretchable electronics that can conform to the body to deliver treatment or diagnose disease.",
+    "content": "<h2>概要</h2><p>Associate Professor Canan Dagdeviren designs stretchable electronics that can conform to the body to deliver treatment or diagnose disease.</p><p><a href=\"https://news.mit.edu/2026/canan-dagdeviren-creates-flexible-electronic-devices-to-save-lives-1222\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT News",
+    "sourceUrl": "https://news.mit.edu/2026/canan-dagdeviren-creates-flexible-electronic-devices-to-save-lives-1222"
+  },
+  {
+    "id": 50,
+    "title": "UN Security Council backs interim secretary-general",
+    "category": "WORLD",
+    "date": "2026-12-22T04:12:42.000Z",
+    "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6085739",
+    "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+    "content": "<h2>概要</h2><p>The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.</p><p><a href=\"https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general"
+  },
+  {
+    "id": 51,
+    "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+    "category": "TECH",
+    "date": "2026-12-22T03:49:39.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+    "content": "<h2>概要</h2><p>\"This vehicle, it’s operational, and it’s time to really start to scale.\"</p><p><a href=\"https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Ars Technica",
+    "sourceUrl": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+  },
+  {
+    "id": 52,
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "category": "TECH",
+    "date": "2026-12-22T02:55:57.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+    "content": "<h2>概要</h2><p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 53,
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "category": "BUSINESS",
+    "date": "2026-12-22T02:55:57.000Z",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+    "content": "<h2>概要</h2><p>Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Business",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 54,
+    "title": " NASA working to fix faulty cooling unit on the International Space Station ",
+    "category": "SPACE",
+    "date": "2026-12-22T02:49:33.000Z",
+    "image": "https://cdn.mos.cms.futurecdn.net/uKjtc3agZKeDdJCvP7Te5T-1920-80.jpg",
+    "summary": "One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.",
+    "content": "<h2>概要</h2><p>One of the ISS' two external cooling systems shut down unexpectedly today (Dec. 21), but the astronauts are safe and the orbiting lab is stable, NASA says.</p><p><a href=\"https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Space.com",
+    "sourceUrl": "https://www.space.com/space-exploration/international-space-station/nasa-working-to-fix-faulty-cooling-unit-on-the-international-space-station"
+  },
+  {
+    "id": 55,
+    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "category": "SPACE",
+    "date": "2026-12-21T23:43:48.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+    "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+    "content": "<h2>概要</h2><p>Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]</p><p><a href=\"https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+  },
+  {
+    "id": 56,
+    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "category": "SPACE",
+    "date": "2026-12-21T23:43:48.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+    "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+    "content": "<h2>概要</h2><p>Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]</p><p><a href=\"https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
+  },
+  {
+    "id": 57,
     "title": "NASA Odyssey's final images of Mars show cratered landscape",
     "category": "SPACE",
     "date": "2026-12-21T23:20:03.000Z",
@@ -77,18 +627,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html"
   },
   {
-    "id": 8,
-    "title": "Nvidia scandal propels Congress to crack down on chip exports",
-    "category": "TECH",
-    "date": "2026-12-21T23:05:26.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.\nThe House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially attached to.\nCollectively, the bills would give Congress stronger oversight of chip exports, increase restrictions on manufacturing equipment to mak …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
-  },
-  {
-    "id": 9,
+    "id": 58,
     "title": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
     "category": "TECH",
     "date": "2026-12-21T23:00:10.000Z",
@@ -99,7 +638,7 @@
     "sourceUrl": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/"
   },
   {
-    "id": 10,
+    "id": 59,
     "title": "NASA's new sun-watching quartet just nailed a solar storm arrival time to within 30 minutes",
     "category": "SPACE",
     "date": "2026-12-21T23:00:06.000Z",
@@ -110,29 +649,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-nasa-sun-quartet-solar-storm.html"
   },
   {
-    "id": 11,
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "category": "WORLD",
-    "date": "2026-12-21T22:52:24.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "content": "<h2>概要</h2><p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 12,
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "category": "BUSINESS",
-    "date": "2026-12-21T22:52:24.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "content": "<h2>概要</h2><p>Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 13,
+    "id": 60,
     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
     "category": "TECH",
     "date": "2026-12-21T22:46:57.000Z",
@@ -143,40 +660,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 14,
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "category": "BUSINESS",
-    "date": "2026-12-21T22:46:57.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-    "content": "<h2>概要</h2><p>The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.</p><p><a href=\"https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 15,
-    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "category": "WORLD",
-    "date": "2026-12-21T22:44:35.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "content": "<h2>概要</h2><p>Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 16,
-    "title": "Congress approves warrantless surveillance — but swears change is coming",
-    "category": "TECH",
-    "date": "2026-12-21T22:37:01.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to sign the extension into law.\nBut, as is often the case with FISA, there's a catch: Section 702 is extended only until mid-June, at which point it will lapse unless Congress reauthorizes it again. This isn't the first time Congress has kicked the FISA can d …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to sign the extension into law.\nBut, as is often the case with FISA, there's a catch: Section 702 is extended only until mid-June, at which point it will lapse unless Congress reauthorizes it again. This isn't the first time Congress has kicked the FISA can d …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
-  },
-  {
-    "id": 17,
+    "id": 61,
     "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
     "category": "TECH",
     "date": "2026-12-21T22:11:56.000Z",
@@ -187,7 +671,7 @@
     "sourceUrl": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/"
   },
   {
-    "id": 18,
+    "id": 62,
     "title": "NASA Awards Contracts to Expand Moon Base Development",
     "category": "SPACE",
     "date": "2026-12-21T22:06:50.000Z",
@@ -198,7 +682,7 @@
     "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
   },
   {
-    "id": 19,
+    "id": 63,
     "title": "NASA Awards Contracts to Expand Moon Base Development",
     "category": "SPACE",
     "date": "2026-12-21T22:06:50.000Z",
@@ -209,18 +693,7 @@
     "sourceUrl": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
   },
   {
-    "id": 20,
-    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-    "category": "TECH",
-    "date": "2026-12-21T21:52:38.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-    "content": "<h2>概要</h2><p>Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.</p><p><a href=\"https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-  },
-  {
-    "id": 21,
+    "id": 64,
     "title": " SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video) ",
     "category": "SPACE",
     "date": "2026-12-21T21:48:39.000Z",
@@ -231,7 +704,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites"
   },
   {
-    "id": 22,
+    "id": 65,
     "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
     "category": "TECH",
     "date": "2026-12-21T21:44:38.000Z",
@@ -242,18 +715,7 @@
     "sourceUrl": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/"
   },
   {
-    "id": 23,
-    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "category": "TECH",
-    "date": "2026-12-21T21:42:20.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default.\nThis week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 earlier this year can be enabled by default.\nThis week's kernel update also introduces support for a few Snapdragon X2 Elite laptops including the ASUS Zenbook A14, Lenovo Yoga Slim 7x Gen11, and HP EliteBook X G2q 14 AI. The expanded device support comes a few months after Qualcomm announced plans to officially support Linux on its Snapdrago …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
-  },
-  {
-    "id": 24,
+    "id": 66,
     "title": "The early universe may have created its own time machines, according to a new theoretical model",
     "category": "SPACE",
     "date": "2026-12-21T21:40:04.000Z",
@@ -264,7 +726,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-early-universe-machines-theoretical.html"
   },
   {
-    "id": 25,
+    "id": 67,
     "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
     "category": "TECH",
     "date": "2026-12-21T21:31:05.000Z",
@@ -275,7 +737,7 @@
     "sourceUrl": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/"
   },
   {
-    "id": 26,
+    "id": 68,
     "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
     "category": "SPACE",
     "date": "2026-12-21T21:27:20.000Z",
@@ -286,7 +748,7 @@
     "sourceUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
   },
   {
-    "id": 27,
+    "id": 69,
     "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
     "category": "SPACE",
     "date": "2026-12-21T21:27:20.000Z",
@@ -297,7 +759,7 @@
     "sourceUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
   },
   {
-    "id": 28,
+    "id": 70,
     "title": " 'Aliens' and 'The Terminator' actor Lance Henriksen has died at 86 ",
     "category": "SPACE",
     "date": "2026-12-21T21:19:08.000Z",
@@ -308,7 +770,7 @@
     "sourceUrl": "https://www.space.com/entertainment/space-movies-shows/aliens-and-the-terminator-actor-lance-henriksen-has-died-at-86"
   },
   {
-    "id": 29,
+    "id": 71,
     "title": "When AI can outthink us, what still makes humans special?",
     "category": "TECH",
     "date": "2026-12-21T21:08:03.000Z",
@@ -319,7 +781,7 @@
     "sourceUrl": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
   },
   {
-    "id": 30,
+    "id": 72,
     "title": "NASA Looks Ahead to Moon Base Mission Control ",
     "category": "SPACE",
     "date": "2026-12-21T21:05:16.000Z",
@@ -330,7 +792,7 @@
     "sourceUrl": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
   },
   {
-    "id": 31,
+    "id": 73,
     "title": "NASA Looks Ahead to Moon Base Mission Control ",
     "category": "SPACE",
     "date": "2026-12-21T21:05:16.000Z",
@@ -341,29 +803,7 @@
     "sourceUrl": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"
   },
   {
-    "id": 32,
-    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-    "category": "TECH",
-    "date": "2026-12-21T20:50:41.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th.\nThe black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including Mount Sharp where the rover is currently ascending. As part of its mission, Odyssey served as a communications relay between rovers on the planet's surface and Earth. Other images feature cratered landscapes as well as a patch of sand dunes identified using Odyssey's Thermal Emission Imaging System …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th.\nThe black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including Mount Sharp where the rover is currently ascending. As part of its mission, Odyssey served as a communications relay between rovers on the planet's surface and Earth. Other images feature cratered landscapes as well as a patch of sand dunes identified using Odyssey's Thermal Emission Imaging System …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
-  },
-  {
-    "id": 33,
-    "title": "New method nearly halves the time it takes to calculate fuel-saving routes between orbits",
-    "category": "SPACE",
-    "date": "2026-12-21T20:50:02.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "In the wake of the Artemis II mission, researchers are trying to hone the mechanics that go into jumping between orbits. A lot of calculations go into these trips before a spacecraft even makes it to the launch pad, and those calculations are where Ph.D. student Koya Yamamoto started his research.",
-    "content": "<h2>概要</h2><p>In the wake of the Artemis II mission, researchers are trying to hone the mechanics that go into jumping between orbits. A lot of calculations go into these trips before a spacecraft even makes it to the launch pad, and those calculations are where Ph.D. student Koya Yamamoto started his research.</p><p><a href=\"https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-method-halves-fuel-routes-orbits.html"
-  },
-  {
-    "id": 34,
+    "id": 74,
     "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
     "category": "TECH",
     "date": "2026-12-21T20:46:23.000Z",
@@ -374,95 +814,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 35,
-    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-    "category": "BUSINESS",
-    "date": "2026-12-21T20:46:23.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-    "content": "<h2>概要</h2><p>Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 36,
-    "title": "Hera asteroid mission versus boulders: What next?",
-    "category": "SPACE",
-    "date": "2026-12-21T20:40:01.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "As the European Space Agency's Hera mission for planetary defense drew near to its target binary asteroid system this fall, its instruments were detecting more than just a pair of asteroids. Numerous bright points became visible: small boulders swarming like bees around these two main bodies.",
-    "content": "<h2>概要</h2><p>As the European Space Agency's Hera mission for planetary defense drew near to its target binary asteroid system this fall, its instruments were detecting more than just a pair of asteroids. Numerous bright points became visible: small boulders swarming like bees around these two main bodies.</p><p><a href=\"https://phys.org/news/2026-12-hera-asteroid-mission-boulders.html\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Phys.org Space",
-    "sourceUrl": "https://phys.org/news/2026-12-hera-asteroid-mission-boulders.html"
-  },
-  {
-    "id": 37,
-    "title": "Robots build solar farms as US solar power growth faces labor shortage",
-    "category": "TECH",
-    "date": "2026-12-21T20:29:59.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
-    "content": "<h2>概要</h2><p>One robot can install 600 solar panels per day in tandem with a human coworker.</p><p><a href=\"https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Ars Technica",
-    "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
-  },
-  {
-    "id": 38,
-    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-    "category": "SPACE",
-    "date": "2026-12-21T20:28:21.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&#038;h=861&#038;fit=clip",
-    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-    "content": "<h2>概要</h2><p>LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.</p><p><a href=\"https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA",
-    "sourceUrl": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
-  },
-  {
-    "id": 39,
-    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-    "category": "SPACE",
-    "date": "2026-12-21T20:28:21.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&#038;h=861&#038;fit=clip",
-    "summary": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-    "content": "<h2>概要</h2><p>LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.</p><p><a href=\"https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
-  },
-  {
-    "id": 40,
-    "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back ",
-    "category": "SPACE",
-    "date": "2026-12-21T20:25:40.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
-    "content": "<h2>概要</h2><p>2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.</p><p><a href=\"https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA",
-    "sourceUrl": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
-  },
-  {
-    "id": 41,
-    "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back ",
-    "category": "SPACE",
-    "date": "2026-12-21T20:25:40.000Z",
-    "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=80",
-    "summary": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
-    "content": "<h2>概要</h2><p>2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.</p><p><a href=\"https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
-  },
-  {
-    "id": 42,
-    "title": "The 13 Best Gifts for the Techie in Your Life (2026)",
-    "category": "TECH",
-    "date": "2026-12-21T20:15:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-    "content": "<h2>概要</h2><p>Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.</p><p><a href=\"https://www.wired.com/story/best-tech-gifts-2026/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/best-tech-gifts-2026/"
-  },
-  {
-    "id": 43,
+    "id": 75,
     "title": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
     "category": "TECH",
     "date": "2026-12-21T20:01:35.000Z",
@@ -473,7 +825,7 @@
     "sourceUrl": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/"
   },
   {
-    "id": 44,
+    "id": 76,
     "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
     "category": "TECH",
     "date": "2026-12-21T20:00:00.000Z",
@@ -484,7 +836,7 @@
     "sourceUrl": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"
   },
   {
-    "id": 45,
+    "id": 77,
     "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
     "category": "TECH",
     "date": "2026-12-21T20:00:00.000Z",
@@ -495,18 +847,7 @@
     "sourceUrl": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221"
   },
   {
-    "id": 46,
-    "title": " On this day in space! Dec. 21, 1968: NASA launches Apollo 8 astronauts to the moon in historic first crewed lunar flight ",
-    "category": "SPACE",
-    "date": "2026-12-21T19:59:48.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/DxLFj8k2yvVGxy8vyZaX8X-1920-80.jpg",
-    "summary": "On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.",
-    "content": "<h2>概要</h2><p>On Dec. 21, 1968, NASA's Apollo 8 mission launched three astronauts to the moon and back. Here's why it mattered.</p><p><a href=\"https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-21-2026"
-  },
-  {
-    "id": 47,
+    "id": 78,
     "title": "94% of SMB leaders using AI say it saves their teams ‘meaningful’ time",
     "category": "TECH",
     "date": "2026-12-21T19:47:31.000Z",
@@ -517,7 +858,7 @@
     "sourceUrl": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/"
   },
   {
-    "id": 48,
+    "id": 79,
     "title": "Watch live: MetOp-SG-B1 launch on Ariane 6",
     "category": "SPACE",
     "date": "2026-12-21T19:45:00.000Z",
@@ -528,7 +869,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
   },
   {
-    "id": 49,
+    "id": 80,
     "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
     "category": "TECH",
     "date": "2026-12-21T19:42:34.000Z",
@@ -539,7 +880,7 @@
     "sourceUrl": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/"
   },
   {
-    "id": 50,
+    "id": 81,
     "title": "Why biologists sense an AI reckoning ahead",
     "category": "TECH",
     "date": "2026-12-21T19:26:41.000Z",
@@ -550,7 +891,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   },
   {
-    "id": 51,
+    "id": 82,
     "title": "Why biologists sense an AI reckoning ahead",
     "category": "TECH",
     "date": "2026-12-21T19:26:41.000Z",
@@ -561,51 +902,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
   },
   {
-    "id": 52,
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "category": "TECH",
-    "date": "2026-12-21T19:00:00.000Z",
-    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.\nAnthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models).  He sa …\nRead the full story at The Verge.",
-    "content": "<h2>概要</h2><p>On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release.\nAnthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models).  He sa …\nRead the full story at The Verge.</p><p><a href=\"https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Verge",
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-  },
-  {
-    "id": 53,
-    "title": "Two polar bears killed in Iceland after rare sighting in country",
-    "category": "WORLD",
-    "date": "2026-12-21T18:58:37.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-    "content": "<h2>概要</h2><p>The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 54,
-    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-    "category": "WORLD",
-    "date": "2026-12-21T18:35:49.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-    "content": "<h2>概要</h2><p>Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 55,
-    "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
-    "category": "TECH",
-    "date": "2026-12-21T18:11:26.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.",
-    "content": "<h2>概要</h2><p>At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028.</p><p><a href=\"https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/"
-  },
-  {
-    "id": 56,
+    "id": 83,
     "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn",
     "category": "TECH",
     "date": "2026-12-21T18:03:18.000Z",
@@ -616,40 +913,7 @@
     "sourceUrl": "https://www.zdnet.com/innovation/openai-eim1-unauthorized-internet-access/"
   },
   {
-    "id": 57,
-    "title": " Brace yourself for two trippy new 'Neuromancer' teaser trailers (video) ",
-    "category": "SPACE",
-    "date": "2026-12-21T18:00:00.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/dMNCEUxcm2spxjpGk2w67b-1920-80.jpg",
-    "summary": "\"All the world’s knowledge, intelligently delivered to your mind.\"",
-    "content": "<h2>概要</h2><p>\"All the world’s knowledge, intelligently delivered to your mind.\"</p><p><a href=\"https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/entertainment/space-movies-shows/brace-yourself-for-two-trippy-new-neuromancer-teaser-trailers-video"
-  },
-  {
-    "id": 58,
-    "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-    "category": "WORLD",
-    "date": "2026-12-21T17:59:27.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-    "content": "<h2>概要</h2><p>Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 59,
-    "title": " What's the real story behind the infamous 'Face on Mars'? ",
-    "category": "SPACE",
-    "date": "2026-12-21T17:00:00.000Z",
-    "image": "https://cdn.mos.cms.futurecdn.net/Wv4wVhW9WBx3zqUitLuvCW-1920-80.jpg",
-    "summary": "In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?",
-    "content": "<h2>概要</h2><p>In 1976, NASA's Viking 1 probe spotted what appeared to resemble a human face peering back at it from the surface of Mars. How did the popular legend gain so much traction?</p><p><a href=\"https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Space.com",
-    "sourceUrl": "https://www.space.com/astronomy/mars/whats-the-real-story-behind-the-infamous-face-on-mars"
-  },
-  {
-    "id": 60,
+    "id": 84,
     "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
     "category": "WORLD",
     "date": "2026-12-21T16:37:32.000Z",
@@ -660,29 +924,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
   },
   {
-    "id": 61,
-    "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-    "category": "TECH",
-    "date": "2026-12-21T16:23:31.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.",
-    "content": "<h2>概要</h2><p>Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers.</p><p><a href=\"https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
-  },
-  {
-    "id": 62,
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "category": "TECH",
-    "date": "2026-12-21T15:54:41.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "content": "<h2>概要</h2><p>It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 63,
+    "id": 85,
     "title": "New brain for Galileo ",
     "category": "SPACE",
     "date": "2026-12-21T15:12:00.000Z",
@@ -693,7 +935,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo"
   },
   {
-    "id": 64,
+    "id": 86,
     "title": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
     "category": "MYSTERY",
     "date": "2026-12-21T15:00:00.000Z",
@@ -704,7 +946,7 @@
     "sourceUrl": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/"
   },
   {
-    "id": 65,
+    "id": 87,
     "title": "Hera asteroid mission versus boulders: what next?",
     "category": "SPACE",
     "date": "2026-12-21T13:58:23.000Z",
@@ -715,7 +957,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next"
   },
   {
-    "id": 66,
+    "id": 88,
     "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
     "category": "TECH",
     "date": "2026-12-21T13:10:00.000Z",
@@ -726,7 +968,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
   },
   {
-    "id": 67,
+    "id": 89,
     "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
     "category": "TECH",
     "date": "2026-12-21T13:10:00.000Z",
@@ -737,29 +979,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/"
   },
   {
-    "id": 68,
-    "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-    "category": "WORLD",
-    "date": "2026-12-21T12:00:25.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4078x2719+0+0/resize/4078x2719!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F81%2F490549ac43faa0b6eaef1b23e7fa%2Fap26355254916548.jpg",
-    "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-    "content": "<h2>概要</h2><p>Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"</p><p><a href=\"https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions"
-  },
-  {
-    "id": 69,
-    "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-    "category": "TECH",
-    "date": "2026-12-21T12:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-    "content": "<h2>概要</h2><p>From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.</p><p><a href=\"https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "Wired",
-    "sourceUrl": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"
-  },
-  {
-    "id": 70,
+    "id": 90,
     "title": "Study opens a route toward more sustainable ammonia production",
     "category": "TECH",
     "date": "2026-12-21T10:00:00.000Z",
@@ -770,18 +990,7 @@
     "sourceUrl": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221"
   },
   {
-    "id": 71,
-    "title": "Study finds the brain knows when its sensory perceptions may be off",
-    "category": "TECH",
-    "date": "2026-12-21T10:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "By comparing human performance to computational models of hearing, researchers showed that the brain can accurately estimate its own uncertainty in perceiving the world.",
-    "content": "<h2>概要</h2><p>By comparing human performance to computational models of hearing, researchers showed that the brain can accurately estimate its own uncertainty in perceiving the world.</p><p><a href=\"https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT News",
-    "sourceUrl": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
-  },
-  {
-    "id": 72,
+    "id": 91,
     "title": "Study opens a route toward more sustainable ammonia production",
     "category": "TECH",
     "date": "2026-12-21T10:00:00.000Z",
@@ -792,7 +1001,7 @@
     "sourceUrl": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221"
   },
   {
-    "id": 73,
+    "id": 92,
     "title": "Study opens a route toward more sustainable ammonia production",
     "category": "SCIENCE",
     "date": "2026-12-21T10:00:00.000Z",
@@ -803,7 +1012,7 @@
     "sourceUrl": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221"
   },
   {
-    "id": 74,
+    "id": 93,
     "title": "Study finds the brain knows when its sensory perceptions may be off",
     "category": "SCIENCE",
     "date": "2026-12-21T10:00:00.000Z",
@@ -814,40 +1023,7 @@
     "sourceUrl": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
   },
   {
-    "id": 75,
-    "title": "The six worst technologies of 2026",
-    "category": "TECH",
-    "date": "2026-12-21T10:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
-    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
-    "content": "<h2>概要</h2><p>Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…</p><p><a href=\"https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
-  },
-  {
-    "id": 76,
-    "title": "The six worst technologies of 2026",
-    "category": "TECH",
-    "date": "2026-12-21T10:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/prime-air-mk30-drones.jpg?w=840",
-    "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…",
-    "content": "<h2>概要</h2><p>Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.  The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology in ways more worrisome than…</p><p><a href=\"https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/"
-  },
-  {
-    "id": 77,
-    "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-    "category": "WORLD",
-    "date": "2026-12-21T09:51:22.000Z",
-    "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6086968",
-    "summary": "Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"",
-    "content": "<h2>概要</h2><p>Three people survived the latest U.S. military strike on small boats in the Eastern Pacific and Caribbean. The Trump administration says similar attacks have killed at least 260 \"narcoterrorists.\"</p><p><a href=\"https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/21/nx-s1-6086968/3-people-survive-u-s-strike-on-boat-in-eastern-pacific"
-  },
-  {
-    "id": 78,
+    "id": 94,
     "title": "Storm Diane batters Spain with 20-metre waves",
     "category": "WORLD",
     "date": "2026-12-21T09:28:17.000Z",
@@ -858,51 +1034,7 @@
     "sourceUrl": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods"
   },
   {
-    "id": 79,
-    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "category": "BUSINESS",
-    "date": "2026-12-21T00:43:14.000Z",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
-    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    "content": "<h2>概要</h2><p>From keeping labels intact to avoiding online scammers, experts share their tips.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Business",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 80,
-    "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-    "category": "WORLD",
-    "date": "2026-12-20T22:28:46.000Z",
-    "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6040029",
-    "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-    "content": "<h2>概要</h2><p>NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.</p><p><a href=\"https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
-  },
-  {
-    "id": 81,
-    "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-    "category": "WORLD",
-    "date": "2026-12-20T14:12:40.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-    "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-    "content": "<h2>概要</h2><p>Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.</p><p><a href=\"https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
-  },
-  {
-    "id": 82,
-    "title": "Hezbollah supporters stream into Beirut for anti-government protest",
-    "category": "WORLD",
-    "date": "2026-12-20T13:41:34.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
-    "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-    "content": "<h2>概要</h2><p>Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.</p><p><a href=\"https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-  },
-  {
-    "id": 83,
+    "id": 95,
     "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
     "category": "WORLD",
     "date": "2026-12-20T06:00:59.000Z",
@@ -913,29 +1045,7 @@
     "sourceUrl": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research"
   },
   {
-    "id": 84,
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "category": "TECH",
-    "date": "2026-12-20T00:40:33.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-    "content": "<h2>概要</h2><p>AI bots are making phone calls on behalf of humans in their millions - but there's a warning.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 85,
-    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-    "category": "TECH",
-    "date": "2026-12-19T23:05:29.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-    "content": "<h2>概要</h2><p>Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 86,
+    "id": 96,
     "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 19)",
     "category": "MYSTERY",
     "date": "2026-12-19T15:00:00.000Z",
@@ -946,7 +1056,7 @@
     "sourceUrl": "https://singularityhub.com/2026/12/19/this-weeks-awesome-tech-stories-from-around-the-web-through-december-19-2/"
   },
   {
-    "id": 87,
+    "id": 97,
     "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
     "category": "WORLD",
     "date": "2026-12-18T20:06:26.000Z",
@@ -957,29 +1067,7 @@
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
   },
   {
-    "id": 88,
-    "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-    "category": "TECH",
-    "date": "2026-12-18T18:55:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.",
-    "content": "<h2>概要</h2><p>Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.</p><p><a href=\"https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT News",
-    "sourceUrl": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218"
-  },
-  {
-    "id": 89,
-    "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
-    "category": "TECH",
-    "date": "2026-12-18T18:15:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
-    "content": "<h2>概要</h2><p>Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.</p><p><a href=\"https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT News",
-    "sourceUrl": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208"
-  },
-  {
-    "id": 90,
+    "id": 98,
     "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
     "category": "TECH",
     "date": "2026-12-18T18:15:00.000Z",
@@ -990,7 +1078,7 @@
     "sourceUrl": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208"
   },
   {
-    "id": 91,
+    "id": 99,
     "title": "The upside of defects — and lessons from 50 years at MIT",
     "category": "TECH",
     "date": "2026-12-18T17:10:00.000Z",
@@ -1001,18 +1089,7 @@
     "sourceUrl": "https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218"
   },
   {
-    "id": 92,
-    "title": "Four MIT students named 2027 Marshall Scholars",
-    "category": "TECH",
-    "date": "2026-12-18T17:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.",
-    "content": "<h2>概要</h2><p>Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.</p><p><a href=\"https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT News Engineering",
-    "sourceUrl": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218"
-  },
-  {
-    "id": 93,
+    "id": 100,
     "title": "Four MIT students named 2027 Marshall Scholars",
     "category": "SCIENCE",
     "date": "2026-12-18T17:00:00.000Z",
@@ -1023,7 +1100,7 @@
     "sourceUrl": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218"
   },
   {
-    "id": 94,
+    "id": 101,
     "title": "New Machine-Resistant Font Confounds AI Crawlers to Help Protect Creative Work",
     "category": "MYSTERY",
     "date": "2026-12-18T15:00:00.000Z",
@@ -1034,73 +1111,7 @@
     "sourceUrl": "https://singularityhub.com/2026/12/18/new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work/"
   },
   {
-    "id": 95,
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "category": "TECH",
-    "date": "2026-12-18T13:10:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
-    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…</p><p><a href=\"https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
-  },
-  {
-    "id": 96,
-    "title": "The Download: Changing Hollywood’s longevity narrative",
-    "category": "TECH",
-    "date": "2026-12-18T13:10:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…",
-    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths…</p><p><a href=\"https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/"
-  },
-  {
-    "id": 97,
-    "title": "Evidence stacks up: Webb details some of first stars to form",
-    "category": "SPACE",
-    "date": "2026-12-18T13:00:00.000Z",
-    "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
-    "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.",
-    "content": "<h2>概要</h2><p>Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own stars. For the first time, evidence from the NASA/ESA/CSA James Webb Space Telescope backs this theory up: Researchers found that Hebe, a pristine galaxy that existed when the Universe was only 440 million years old, contains a large fraction of stars like the first ones to form in the Universe.</p><p><a href=\"https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "ESA Top News",
-    "sourceUrl": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
-  },
-  {
-    "id": 98,
-    "title": "Why people aren’t always on board with longevity research",
-    "category": "TECH",
-    "date": "2026-12-18T10:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
-    "content": "<h2>概要</h2><p>Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…</p><p><a href=\"https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
-  },
-  {
-    "id": 99,
-    "title": "Why people aren’t always on board with longevity research",
-    "category": "TECH",
-    "date": "2026-12-18T10:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
-    "content": "<h2>概要</h2><p>Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…</p><p><a href=\"https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/"
-  },
-  {
-    "id": 100,
-    "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-    "category": "WORLD",
-    "date": "2026-12-17T21:58:47.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory\nDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.\nThe US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.\n Continue reading...",
-    "content": "<h2>概要</h2><p>The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory\nDonald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.\nThe US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.\n Continue reading...</p><p><a href=\"https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "The Guardian World",
-    "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
-  },
-  {
-    "id": 101,
+    "id": 102,
     "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder ",
     "category": "SCIENCE",
     "date": "2026-12-17T21:55:00.000Z",
@@ -1111,7 +1122,7 @@
     "sourceUrl": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217"
   },
   {
-    "id": 102,
+    "id": 103,
     "title": "The Brain May Be Running Algorithms Mathematicians Invented Decades Ago",
     "category": "MYSTERY",
     "date": "2026-12-17T15:00:00.000Z",
@@ -1120,17 +1131,6 @@
     "content": "<h2>概要</h2><p>Learning how the brain tracks competing choices could help us understand what happens when decision-making breaks down.\nThe post The Brain May Be Running Algorithms Mathematicians Invented Decades Ago appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "Singularity Hub",
     "sourceUrl": "https://singularityhub.com/2026/12/17/the-brain-may-be-running-algorithms-mathematicians-invented-decades-ago/"
-  },
-  {
-    "id": 103,
-    "title": "Key outcomes of the 353rd ESA Council meeting ",
-    "category": "SPACE",
-    "date": "2026-12-17T13:15:00.000Z",
-    "image": "https://media.esa.int/legacy/web/images/esa_multimedia/images/2016/11/europe_seen_by_ers_satellite/16486928-1-eng-GB/192835/image-thumb__192835__fit_large/Europe_seen_by_ERS_satellite.55367fc0.webp",
-    "summary": "ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a series of agreements.",
-    "content": "<h2>概要</h2><p>ESA Member States reviewed the successful outcome of the Intermediate Ministerial Meeting (IMM26) on space exploration, adopted the agency’s €7.9 billion budgets for 2027 and advanced international cooperation through a series of agreements.</p><p><a href=\"https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "ESA Top News",
-    "sourceUrl": "https://www.esa.int/articles/key-outcomes-of-the-353rd-esa-council-meeting"
   },
   {
     "id": 104,
