@@ -1,6 +1,28 @@
 [
   {
     "id": 1,
+    "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+    "category": "WORLD",
+    "date": "2026-12-25T03:16:22.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+    "content": "<h2>概要</h2><p>The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 2,
+    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+    "category": "WORLD",
+    "date": "2026-12-25T01:21:15.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "content": "<h2>概要</h2><p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 3,
     "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
     "category": "WORLD",
     "date": "2026-12-24T21:27:24.000Z",
@@ -11,18 +33,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
   },
   {
-    "id": 2,
-    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-    "category": "WORLD",
-    "date": "2026-12-24T21:22:33.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-    "content": "<h2>概要</h2><p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 3,
+    "id": 4,
     "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
     "category": "WORLD",
     "date": "2026-12-24T20:56:02.000Z",
@@ -33,7 +44,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
     "category": "SCIENCE",
     "date": "2026-12-24T20:20:05.000Z",
@@ -44,7 +55,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
     "category": "SPACE",
     "date": "2026-12-24T20:20:05.000Z",
@@ -55,8 +66,8 @@
     "sourceUrl": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
   },
   {
-    "id": 6,
-    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "id": 7,
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
     "category": "WORLD",
     "date": "2026-12-24T19:16:27.000Z",
     "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
@@ -66,8 +77,8 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 7,
-    "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+    "id": 8,
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
     "category": "BUSINESS",
     "date": "2026-12-24T19:16:27.000Z",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
@@ -77,7 +88,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 8,
+    "id": 9,
     "title": " Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line ",
     "category": "SPACE",
     "date": "2026-12-24T19:08:06.000Z",
@@ -88,7 +99,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line"
   },
   {
-    "id": 9,
+    "id": 10,
     "title": "Custom protein scaffolds guide crystal growth with atomic precision",
     "category": "SCIENCE",
     "date": "2026-12-24T19:00:05.000Z",
@@ -99,7 +110,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
   },
   {
-    "id": 10,
+    "id": 11,
     "title": " 'A historic decision': Europe pushing for greater autonomy in space, less reliance on the US ",
     "category": "SPACE",
     "date": "2026-12-24T19:00:00.000Z",
@@ -110,7 +121,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/a-historic-decision-europe-pushing-for-greater-autonomy-in-space-less-reliance-on-the-us"
   },
   {
-    "id": 11,
+    "id": 12,
     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
     "category": "TECH",
     "date": "2026-12-24T18:44:38.000Z",
@@ -121,7 +132,7 @@
     "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
   },
   {
-    "id": 12,
+    "id": 13,
     "title": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
     "category": "SCIENCE",
     "date": "2026-12-24T18:00:04.000Z",
@@ -132,7 +143,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html"
   },
   {
-    "id": 13,
+    "id": 14,
     "title": "How a parasite rewrites the rules of protein production",
     "category": "SCIENCE",
     "date": "2026-12-24T18:00:02.000Z",
@@ -143,7 +154,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
     "category": "TECH",
     "date": "2026-12-24T18:00:00.000Z",
@@ -154,7 +165,7 @@
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": " 'What we're doing is truly revolutionary': Air-breathing, low-orbiting satellites could help solve space's sustainability crisis ",
     "category": "SPACE",
     "date": "2026-12-24T18:00:00.000Z",
@@ -165,7 +176,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/satellites/what-were-doing-is-truly-revolutionary-air-breathing-low-orbiting-satellites-could-help-solve-spaces-sustainability-crisis"
   },
   {
-    "id": 16,
+    "id": 17,
     "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
     "category": "SCIENCE",
     "date": "2026-12-24T17:40:04.000Z",
@@ -174,17 +185,6 @@
     "content": "<h2>概要</h2><p>We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge the distance to their prey. However, a new study of more than 700 mammal species found little evidence supporting either explanation, and the researchers have another idea.</p><p><a href=\"https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "Phys.org",
     "sourceUrl": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html"
-  },
-  {
-    "id": 17,
-    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "category": "WORLD",
-    "date": "2026-12-24T17:14:35.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-    "content": "<h2>概要</h2><p>The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".</p><p><a href=\"https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
   },
   {
     "id": 18,
@@ -353,6 +353,17 @@
   },
   {
     "id": 33,
+    "title": "Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers",
+    "category": "MYSTERY",
+    "date": "2026-12-24T15:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "CAR T therapies now target tumors. Next, they'll rally the wider immune system to snuff these cancers out.\nThe post Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>CAR T therapies now target tumors. Next, they'll rally the wider immune system to snuff these cancers out.\nThe post Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/"
+  },
+  {
+    "id": 34,
     "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
     "category": "WORLD",
     "date": "2026-12-24T14:40:34.000Z",
@@ -363,7 +374,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
   },
   {
-    "id": 34,
+    "id": 35,
     "title": "US and China agree to extend trade truce by six months",
     "category": "BUSINESS",
     "date": "2026-12-24T14:25:11.000Z",
@@ -374,7 +385,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 35,
+    "id": 36,
     "title": "Giant airship company goes into administration",
     "category": "BUSINESS",
     "date": "2026-12-24T13:34:28.000Z",
@@ -385,7 +396,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 36,
+    "id": 37,
     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
     "category": "TECH",
     "date": "2026-12-24T13:08:03.000Z",
@@ -396,7 +407,7 @@
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
   },
   {
-    "id": 37,
+    "id": 38,
     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
     "category": "TECH",
     "date": "2026-12-24T13:00:41.000Z",
@@ -407,7 +418,7 @@
     "sourceUrl": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
   },
   {
-    "id": 38,
+    "id": 39,
     "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
     "category": "TECH",
     "date": "2026-12-24T13:00:00.000Z",
@@ -418,7 +429,7 @@
     "sourceUrl": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"
   },
   {
-    "id": 39,
+    "id": 40,
     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
     "category": "TECH",
     "date": "2026-12-24T12:52:12.000Z",
@@ -429,7 +440,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 40,
+    "id": 41,
     "title": "Meta ordered to stop selling smart glasses in the Netherlands",
     "category": "TECH",
     "date": "2026-12-24T12:34:55.000Z",
@@ -440,7 +451,7 @@
     "sourceUrl": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
   },
   {
-    "id": 41,
+    "id": 42,
     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
     "category": "TECH",
     "date": "2026-12-24T12:00:10.000Z",
@@ -451,7 +462,7 @@
     "sourceUrl": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
   },
   {
-    "id": 42,
+    "id": 43,
     "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
     "category": "WORLD",
     "date": "2026-12-24T11:30:18.000Z",
@@ -462,7 +473,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
   },
   {
-    "id": 43,
+    "id": 44,
     "title": "6 Best Prepaid Phone Plans (2026): Tello, Boost, Google Fi, More",
     "category": "TECH",
     "date": "2026-12-24T11:30:00.000Z",
@@ -473,7 +484,7 @@
     "sourceUrl": "https://www.wired.com/gallery/best-prepaid-phone-plans/"
   },
   {
-    "id": 44,
+    "id": 45,
     "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
     "category": "WORLD",
     "date": "2026-12-24T11:13:06.000Z",
@@ -484,7 +495,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
   },
   {
-    "id": 45,
+    "id": 46,
     "title": "EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?",
     "category": "TECH",
     "date": "2026-12-24T11:02:00.000Z",
@@ -495,7 +506,7 @@
     "sourceUrl": "https://www.wired.com/review/ecoflow-titan-5000-plus/"
   },
   {
-    "id": 46,
+    "id": 47,
     "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
     "category": "TECH",
     "date": "2026-12-24T11:00:00.000Z",
@@ -506,7 +517,7 @@
     "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/"
   },
   {
-    "id": 47,
+    "id": 48,
     "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
     "category": "TECH",
     "date": "2026-12-24T11:00:00.000Z",
@@ -517,7 +528,7 @@
     "sourceUrl": "https://www.wired.com/story/expired-tired-wired-ai-religion/"
   },
   {
-    "id": 48,
+    "id": 49,
     "title": "KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound",
     "category": "TECH",
     "date": "2026-12-24T10:45:00.000Z",
@@ -528,7 +539,7 @@
     "sourceUrl": "https://www.wired.com/review/klh-audio-model-four/"
   },
   {
-    "id": 49,
+    "id": 50,
     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
     "category": "SPACE",
     "date": "2026-12-24T10:00:00.000Z",
@@ -539,7 +550,7 @@
     "sourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
   },
   {
-    "id": 50,
+    "id": 51,
     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
     "category": "SPACE",
     "date": "2026-12-24T10:00:00.000Z",
@@ -550,7 +561,7 @@
     "sourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
   },
   {
-    "id": 51,
+    "id": 52,
     "title": "MIT engineers turn plastic waste into food ingredients",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -561,7 +572,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
   },
   {
-    "id": 52,
+    "id": 53,
     "title": "MIT engineers turn plastic waste into food ingredients",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -572,7 +583,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
   },
   {
-    "id": 53,
+    "id": 54,
     "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
     "category": "WORLD",
     "date": "2026-12-24T10:00:00.000Z",
@@ -581,17 +592,6 @@
     "content": "<h2>概要</h2><p>Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.</p><p><a href=\"https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "NPR World",
     "sourceUrl": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban"
-  },
-  {
-    "id": 54,
-    "title": "AI is giving people an extreme case of future shock",
-    "category": "TECH",
-    "date": "2026-12-24T10:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-    "content": "<h2>概要</h2><p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…</p><p><a href=\"https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
   },
   {
     "id": 55,
@@ -606,6 +606,17 @@
   },
   {
     "id": 56,
+    "title": "AI is giving people an extreme case of future shock",
+    "category": "TECH",
+    "date": "2026-12-24T10:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+    "content": "<h2>概要</h2><p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…</p><p><a href=\"https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+  },
+  {
+    "id": 57,
     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
     "category": "SPACE",
     "date": "2026-12-24T05:05:00.000Z",
@@ -616,7 +627,7 @@
     "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
   },
   {
-    "id": 57,
+    "id": 58,
     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
     "category": "SPACE",
     "date": "2026-12-24T05:05:00.000Z",
@@ -627,7 +638,7 @@
     "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
   },
   {
-    "id": 58,
+    "id": 59,
     "title": "Wage inequality among members hinders unions",
     "category": "TECH",
     "date": "2026-12-24T05:00:00.000Z",
@@ -638,7 +649,7 @@
     "sourceUrl": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224"
   },
   {
-    "id": 59,
+    "id": 60,
     "title": "In Memoriam: Our top 12 Clint Eastwood films",
     "category": "TECH",
     "date": "2026-12-23T23:10:59.000Z",
@@ -649,7 +660,7 @@
     "sourceUrl": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/"
   },
   {
-    "id": 60,
+    "id": 61,
     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "category": "SPACE",
     "date": "2026-12-23T22:42:08.000Z",
@@ -660,7 +671,7 @@
     "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
   },
   {
-    "id": 61,
+    "id": 62,
     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "category": "SPACE",
     "date": "2026-12-23T22:42:08.000Z",
@@ -671,7 +682,7 @@
     "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
   },
   {
-    "id": 62,
+    "id": 63,
     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
     "category": "WORLD",
     "date": "2026-12-23T20:55:41.000Z",
@@ -682,7 +693,7 @@
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
   },
   {
-    "id": 63,
+    "id": 64,
     "title": "A magical night: MIT music ensembles perform for the New England Patriots and their fans",
     "category": "TECH",
     "date": "2026-12-23T20:00:00.000Z",
@@ -693,7 +704,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-music-ensembles-perform-for-new-england-patriots-and-fans-1223"
   },
   {
-    "id": 64,
+    "id": 65,
     "title": "Physicists use light to “see” an atom, without actually illuminating it",
     "category": "SCIENCE",
     "date": "2026-12-23T17:30:00.000Z",
@@ -704,7 +715,7 @@
     "sourceUrl": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
   },
   {
-    "id": 65,
+    "id": 66,
     "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
     "category": "TECH",
     "date": "2026-12-23T17:29:40.000Z",
@@ -715,7 +726,7 @@
     "sourceUrl": "https://www.zdnet.com/health/whoop-ai-agent-doctor/"
   },
   {
-    "id": 66,
+    "id": 67,
     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
     "category": "SPACE",
     "date": "2026-12-23T17:00:09.000Z",
@@ -726,7 +737,7 @@
     "sourceUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
   },
   {
-    "id": 67,
+    "id": 68,
     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
     "category": "SPACE",
     "date": "2026-12-23T17:00:09.000Z",
@@ -737,7 +748,7 @@
     "sourceUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
   },
   {
-    "id": 68,
+    "id": 69,
     "title": "The problem with crop-based jet fuel",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -746,42 +757,9 @@
     "content": "<h2>概要</h2><p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "MIT Technology Review",
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
-  },
-  {
-    "id": 69,
-    "title": "See the data behind our investigation of deaths at the border",
-    "category": "TECH",
-    "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
-    "content": "<h2>概要</h2><p>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
     "id": 70,
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "category": "TECH",
-    "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-    "content": "<h2>概要</h2><p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-  },
-  {
-    "id": 71,
-    "title": "The problem with crop-based jet fuel",
-    "category": "TECH",
-    "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-    "content": "<h2>概要</h2><p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
-  },
-  {
-    "id": 72,
     "title": "See the data behind our investigation of deaths at the border",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -792,7 +770,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
-    "id": 73,
+    "id": 71,
     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -803,15 +781,37 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   },
   {
+    "id": 72,
+    "title": "The problem with crop-based jet fuel",
+    "category": "TECH",
+    "date": "2026-12-23T17:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+    "content": "<h2>概要</h2><p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+  },
+  {
+    "id": 73,
+    "title": "See the data behind our investigation of deaths at the border",
+    "category": "TECH",
+    "date": "2026-12-23T17:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
+    "content": "<h2>概要</h2><p>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+  },
+  {
     "id": 74,
-    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-    "category": "SPACE",
-    "date": "2026-12-23T16:02:41.000Z",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-    "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
-    "content": "<h2>概要</h2><p>On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]</p><p><a href=\"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA",
-    "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "category": "TECH",
+    "date": "2026-12-23T17:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+    "content": "<h2>概要</h2><p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   },
   {
     "id": 75,
@@ -821,11 +821,22 @@
     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
     "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
     "content": "<h2>概要</h2><p>On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]</p><p><a href=\"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
+    "source": "NASA",
     "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
   },
   {
     "id": 76,
+    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "category": "SPACE",
+    "date": "2026-12-23T16:02:41.000Z",
+    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+    "summary": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+    "content": "<h2>概要</h2><p>On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]</p><p><a href=\"https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+  },
+  {
+    "id": 77,
     "title": "Study may explain how the adult brain can learn new information quickly",
     "category": "SCIENCE",
     "date": "2026-12-23T16:00:00.000Z",
@@ -836,7 +847,7 @@
     "sourceUrl": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
   },
   {
-    "id": 77,
+    "id": 78,
     "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
     "category": "TECH",
     "date": "2026-12-23T14:40:00.000Z",
@@ -847,7 +858,7 @@
     "sourceUrl": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
   },
   {
-    "id": 78,
+    "id": 79,
     "title": "Hera’s asteroids spotlit in sunlight",
     "category": "SPACE",
     "date": "2026-12-23T13:56:16.000Z",
@@ -856,17 +867,6 @@
     "content": "<h2>概要</h2><p>An alternative view from the European Space Agency’s Hera mission for planetary defence of the Didymos and Dimorphos asteroids, seen here bathed in direct sunlight from just 13.8 km away. Most previous images seen so far include angled shadows that highlight surface textures and relief; this is more like looking at the full Moon from Earth.</p><p><a href=\"https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "ESA Top News",
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight"
-  },
-  {
-    "id": 79,
-    "title": "The Download: Science’s existential AI crisis and the right to know",
-    "category": "TECH",
-    "date": "2026-12-23T13:10:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
-    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
   },
   {
     "id": 80,
@@ -881,6 +881,17 @@
   },
   {
     "id": 81,
+    "title": "The Download: Science’s existential AI crisis and the right to know",
+    "category": "TECH",
+    "date": "2026-12-23T13:10:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/09/martincic-2026-supertopic-thumb_d7484f.jpg?w=840",
+    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…",
+    "content": "<h2>概要</h2><p>This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+  },
+  {
+    "id": 82,
     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
     "category": "TECH",
     "date": "2026-12-23T12:36:17.000Z",
@@ -891,7 +902,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 82,
+    "id": 83,
     "title": "Why new US chip controls will be all but impossible to enforce",
     "category": "TECH",
     "date": "2026-12-23T09:57:01.000Z",
@@ -902,7 +913,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 83,
+    "id": 84,
     "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
     "category": "WORLD",
     "date": "2026-12-23T06:00:25.000Z",
@@ -913,7 +924,7 @@
     "sourceUrl": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
   },
   {
-    "id": 84,
+    "id": 85,
     "title": "US homeland security orders Somali refugees to leave country or be deported",
     "category": "WORLD",
     "date": "2026-12-23T00:55:17.000Z",
@@ -924,7 +935,7 @@
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
   },
   {
-    "id": 85,
+    "id": 86,
     "title": "Why TV prices are beating inflation",
     "category": "TECH",
     "date": "2026-12-23T00:01:37.000Z",
@@ -935,7 +946,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 86,
+    "id": 87,
     "title": "I tried Google Home’s big December update – now Gemini gets to the point",
     "category": "TECH",
     "date": "2026-12-22T21:38:31.000Z",
@@ -946,7 +957,7 @@
     "sourceUrl": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/"
   },
   {
-    "id": 87,
+    "id": 88,
     "title": "MIT community in 2026: A year in review",
     "category": "TECH",
     "date": "2026-12-22T20:30:00.000Z",
@@ -954,21 +965,21 @@
     "summary": "Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.",
     "content": "<h2>概要</h2><p>Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.</p><p><a href=\"https://news.mit.edu/2026/mit-community-year-review-1222\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "MIT News Engineering",
-    "sourceUrl": "https://news.mit.edu/2026/mit-community-year-review-1222"
-  },
-  {
-    "id": 88,
-    "title": "MIT community in 2026: A year in review",
-    "category": "SCIENCE",
-    "date": "2026-12-22T20:30:00.000Z",
-    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.",
-    "content": "<h2>概要</h2><p>Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.</p><p><a href=\"https://news.mit.edu/2026/mit-community-year-review-1222\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT News Science",
     "sourceUrl": "https://news.mit.edu/2026/mit-community-year-review-1222"
   },
   {
     "id": 89,
+    "title": "MIT community in 2026: A year in review",
+    "category": "SCIENCE",
+    "date": "2026-12-22T20:30:00.000Z",
+    "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.",
+    "content": "<h2>概要</h2><p>Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.</p><p><a href=\"https://news.mit.edu/2026/mit-community-year-review-1222\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT News Science",
+    "sourceUrl": "https://news.mit.edu/2026/mit-community-year-review-1222"
+  },
+  {
+    "id": 90,
     "title": "MIT community members elected to the National Academy of Inventors for 2026",
     "category": "TECH",
     "date": "2026-12-22T20:15:00.000Z",
@@ -979,7 +990,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
   },
   {
-    "id": 90,
+    "id": 91,
     "title": "MIT community members elected to the National Academy of Inventors for 2026",
     "category": "SCIENCE",
     "date": "2026-12-22T20:15:00.000Z",
@@ -990,7 +1001,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
   },
   {
-    "id": 91,
+    "id": 92,
     "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
     "category": "TECH",
     "date": "2026-12-22T17:42:10.000Z",
@@ -1001,7 +1012,7 @@
     "sourceUrl": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/"
   },
   {
-    "id": 92,
+    "id": 93,
     "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
     "category": "TECH",
     "date": "2026-12-22T16:38:12.000Z",
@@ -1012,7 +1023,18 @@
     "sourceUrl": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/"
   },
   {
-    "id": 93,
+    "id": 94,
+    "title": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
+    "category": "MYSTERY",
+    "date": "2026-12-22T15:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons.\nThe post Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons.\nThe post Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/"
+  },
+  {
+    "id": 95,
     "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
     "category": "TECH",
     "date": "2026-12-22T14:59:22.000Z",
@@ -1023,7 +1045,7 @@
     "sourceUrl": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
   },
   {
-    "id": 94,
+    "id": 96,
     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
     "category": "TECH",
     "date": "2026-12-22T10:00:00.000Z",
@@ -1034,7 +1056,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
   },
   {
-    "id": 95,
+    "id": 97,
     "title": "Extended Hera mission will go to unknown asteroid",
     "category": "SPACE",
     "date": "2026-12-22T09:59:14.000Z",
@@ -1045,7 +1067,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid"
   },
   {
-    "id": 96,
+    "id": 98,
     "title": "Artemis solar wing controller tested in Europe",
     "category": "SPACE",
     "date": "2026-12-22T08:58:32.000Z",
@@ -1056,7 +1078,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe"
   },
   {
-    "id": 97,
+    "id": 99,
     "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
     "category": "WORLD",
     "date": "2026-12-22T05:00:56.000Z",
@@ -1067,7 +1089,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
   },
   {
-    "id": 98,
+    "id": 100,
     "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
     "category": "WORLD",
     "date": "2026-12-21T16:37:32.000Z",
@@ -1078,7 +1100,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
   },
   {
-    "id": 99,
+    "id": 101,
     "title": "New brain for Galileo ",
     "category": "SPACE",
     "date": "2026-12-21T15:12:00.000Z",
@@ -1089,7 +1111,18 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo"
   },
   {
-    "id": 100,
+    "id": 102,
+    "title": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
+    "category": "MYSTERY",
+    "date": "2026-12-21T15:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Endurance is only one of the boxes practical fusion reactors will need to tick, but the results suggest it's a problem the private sector can crack.\nThe post Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>Endurance is only one of the boxes practical fusion reactors will need to tick, but the results suggest it's a problem the private sector can crack.\nThe post Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/"
+  },
+  {
+    "id": 103,
     "title": "Hera asteroid mission versus boulders: what next?",
     "category": "SPACE",
     "date": "2026-12-21T13:58:23.000Z",
@@ -1098,5 +1131,27 @@
     "content": "<h2>概要</h2><p>As the European Space Agency’s Hera mission for planetary defence drew near to its target binary asteroid system this autumn, its instruments were detecting more than just a pair of asteroids. Numerous bright points became visible: small boulders swarming like bees around these two main bodies.</p><p><a href=\"https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "ESA Top News",
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next"
+  },
+  {
+    "id": 104,
+    "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 19)",
+    "category": "MYSTERY",
+    "date": "2026-12-19T15:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Every week, we scour the web for important, insightful, and fascinating stories in science and technology.\nThe post This Week’s Awesome Tech Stories From Around the Web (Through December 19) appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>Every week, we scour the web for important, insightful, and fascinating stories in science and technology.\nThe post This Week’s Awesome Tech Stories From Around the Web (Through December 19) appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/19/this-weeks-awesome-tech-stories-from-around-the-web-through-december-19-2/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/19/this-weeks-awesome-tech-stories-from-around-the-web-through-december-19-2/"
+  },
+  {
+    "id": 105,
+    "title": "New Machine-Resistant Font Confounds AI Crawlers to Help Protect Creative Work",
+    "category": "MYSTERY",
+    "date": "2026-12-18T15:00:00.000Z",
+    "image": "https://counter.theconversation.com/content/298481/count.gif?distributor=republish-lightbox-advanced",
+    "summary": "To readers, the words look normal. But underneath, the code is scrambled. When an AI scraper attempts to copy or interpret the text, what they extract is effectively nonsense.\nThe post New Machine-Resistant Font Confounds AI Crawlers to Help Protect Creative Work appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>To readers, the words look normal. But underneath, the code is scrambled. When an AI scraper attempts to copy or interpret the text, what they extract is effectively nonsense.\nThe post New Machine-Resistant Font Confounds AI Crawlers to Help Protect Creative Work appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/18/new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/18/new-machine-resistant-font-confounds-ai-crawlers-to-help-protect-creative-work/"
   }
 ]
