@@ -1,17 +1,28 @@
 [
   {
     "id": 1,
-    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
     "category": "WORLD",
-    "date": "2026-12-25T22:23:34.000Z",
+    "date": "2026-12-26T04:59:12.000Z",
     "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-    "content": "<h2>概要</h2><p>The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+    "content": "<h2>概要</h2><p>At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "BBC World",
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
   },
   {
     "id": 2,
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "category": "TECH",
+    "date": "2026-12-26T00:15:05.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+    "content": "<h2>概要</h2><p>Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC Technology",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 3,
     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
     "category": "WORLD",
     "date": "2026-12-25T21:15:05.000Z",
@@ -22,7 +33,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 3,
+    "id": 4,
     "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
     "category": "SCIENCE",
     "date": "2026-12-25T20:20:01.000Z",
@@ -33,7 +44,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
   },
   {
-    "id": 4,
+    "id": 5,
     "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
     "category": "WORLD",
     "date": "2026-12-25T19:26:38.000Z",
@@ -44,7 +55,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 5,
+    "id": 6,
     "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
     "category": "SCIENCE",
     "date": "2026-12-25T17:20:01.000Z",
@@ -55,7 +66,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
   },
   {
-    "id": 6,
+    "id": 7,
     "title": " Scientists make Dune sandworms a reality for underground and undersea exploration ",
     "category": "SPACE",
     "date": "2026-12-25T17:00:00.000Z",
@@ -66,7 +77,7 @@
     "sourceUrl": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
   },
   {
-    "id": 7,
+    "id": 8,
     "title": " High-flying holiday portrait | Space photo of the day for Dec. 25, 2026 ",
     "category": "SPACE",
     "date": "2026-12-25T16:57:39.000Z",
@@ -77,7 +88,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
   },
   {
-    "id": 8,
+    "id": 9,
     "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
     "category": "WORLD",
     "date": "2026-12-25T16:09:00.000Z",
@@ -88,7 +99,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 9,
+    "id": 10,
     "title": " On this day in space! Dec. 25, 2004: Cassini spacecraft at Saturn deploys Huygens probe to land on Titan ",
     "category": "SPACE",
     "date": "2026-12-25T16:02:17.000Z",
@@ -99,7 +110,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-25-2026"
   },
   {
-    "id": 10,
+    "id": 11,
     "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
     "category": "SCIENCE",
     "date": "2026-12-25T16:00:02.000Z",
@@ -110,7 +121,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
   },
   {
-    "id": 11,
+    "id": 12,
     "title": " Explore the Christmas night sky: From a celestial cross to a heavenly manger ",
     "category": "SPACE",
     "date": "2026-12-25T15:56:46.000Z",
@@ -121,7 +132,7 @@
     "sourceUrl": "https://www.space.com/stargazing/explore-the-christmas-night-sky-from-a-celestial-cross-to-a-heavenly-manger"
   },
   {
-    "id": 12,
+    "id": 13,
     "title": " Astronauts beam Christmas cheer to the people of Earth: 'I've spent Christmas away a lot before, but never away from the planet' (video) ",
     "category": "SPACE",
     "date": "2026-12-25T15:53:27.000Z",
@@ -132,7 +143,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/international-space-station/astronauts-beam-christmas-cheer-to-the-people-of-earth-ive-spent-christmas-away-a-lot-before-but-never-away-from-the-planet-video"
   },
   {
-    "id": 13,
+    "id": 14,
     "title": "The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?",
     "category": "MYSTERY",
     "date": "2026-12-25T15:00:15.000Z",
@@ -143,7 +154,7 @@
     "sourceUrl": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/"
   },
   {
-    "id": 14,
+    "id": 15,
     "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
     "category": "SCIENCE",
     "date": "2026-12-25T14:30:01.000Z",
@@ -154,7 +165,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
   },
   {
-    "id": 15,
+    "id": 16,
     "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
     "category": "SPACE",
     "date": "2026-12-25T14:30:01.000Z",
@@ -165,7 +176,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
   },
   {
-    "id": 16,
+    "id": 17,
     "title": "China warns of global economic chaos over US chip law",
     "category": "WORLD",
     "date": "2026-12-25T14:01:20.000Z",
@@ -176,7 +187,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 17,
+    "id": 18,
     "title": "China warns of global economic chaos over US chip law",
     "category": "TECH",
     "date": "2026-12-25T14:01:20.000Z",
@@ -187,7 +198,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 18,
+    "id": 19,
     "title": "China warns of global economic chaos over US chip law",
     "category": "BUSINESS",
     "date": "2026-12-25T14:01:20.000Z",
@@ -198,7 +209,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 19,
+    "id": 20,
     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
     "category": "TECH",
     "date": "2026-12-25T13:00:00.000Z",
@@ -209,7 +220,7 @@
     "sourceUrl": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
   },
   {
-    "id": 20,
+    "id": 21,
     "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
     "category": "WORLD",
     "date": "2026-12-25T12:21:37.000Z",
@@ -220,7 +231,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
   },
   {
-    "id": 21,
+    "id": 22,
     "title": "Which molecular properties allow us to detect smells? It depends on the smell",
     "category": "SCIENCE",
     "date": "2026-12-25T12:00:01.000Z",
@@ -231,7 +242,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-molecular-properties.html"
   },
   {
-    "id": 22,
+    "id": 23,
     "title": "Jensen Huang and the dark side of the founder myth",
     "category": "TECH",
     "date": "2026-12-25T12:00:00.000Z",
@@ -242,7 +253,7 @@
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   },
   {
-    "id": 23,
+    "id": 24,
     "title": "Volkswagen is the canary in China’s automotive coal mine",
     "category": "TECH",
     "date": "2026-12-25T12:00:00.000Z",
@@ -253,7 +264,7 @@
     "sourceUrl": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
   },
   {
-    "id": 24,
+    "id": 25,
     "title": "4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro",
     "category": "TECH",
     "date": "2026-12-25T12:00:00.000Z",
@@ -264,7 +275,7 @@
     "sourceUrl": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
   },
   {
-    "id": 25,
+    "id": 26,
     "title": "Element Roku TV Smart Projector Review: Simply Budget",
     "category": "TECH",
     "date": "2026-12-25T11:15:00.000Z",
@@ -275,7 +286,7 @@
     "sourceUrl": "https://www.wired.com/review/element-roku-tv-smart-projector/"
   },
   {
-    "id": 26,
+    "id": 27,
     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
     "category": "TECH",
     "date": "2026-12-25T11:00:28.000Z",
@@ -286,7 +297,7 @@
     "sourceUrl": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
   },
   {
-    "id": 27,
+    "id": 28,
     "title": "Folding Phones Finally Broke Through in 2026",
     "category": "TECH",
     "date": "2026-12-25T11:00:00.000Z",
@@ -297,7 +308,7 @@
     "sourceUrl": "https://www.wired.com/story/expired-tired-wired-foldable-phones/"
   },
   {
-    "id": 28,
+    "id": 29,
     "title": "The Year Every Brand Promised to Solve Your Scrolling Problem",
     "category": "TECH",
     "date": "2026-12-25T11:00:00.000Z",
@@ -308,7 +319,7 @@
     "sourceUrl": "https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/"
   },
   {
-    "id": 29,
+    "id": 30,
     "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
     "category": "WORLD",
     "date": "2026-12-25T10:56:42.000Z",
@@ -319,7 +330,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
   },
   {
-    "id": 30,
+    "id": 31,
     "title": "Everything to Look for When Buying a New Laptop Right Now",
     "category": "TECH",
     "date": "2026-12-25T10:30:00.000Z",
@@ -328,17 +339,6 @@
     "content": "<h2>概要</h2><p>Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.</p><p><a href=\"https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "Wired",
     "sourceUrl": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/"
-  },
-  {
-    "id": 31,
-    "title": "Tiny trackers are unlocking the lives of insects",
-    "category": "TECH",
-    "date": "2026-12-25T10:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-    "content": "<h2>概要</h2><p>In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…</p><p><a href=\"https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
   },
   {
     "id": 32,
@@ -353,6 +353,17 @@
   },
   {
     "id": 33,
+    "title": "Tiny trackers are unlocking the lives of insects",
+    "category": "TECH",
+    "date": "2026-12-25T10:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+    "content": "<h2>概要</h2><p>In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…</p><p><a href=\"https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+  },
+  {
+    "id": 34,
     "title": "Catherine Pollard to become first female UN secretary general, but only temporarily",
     "category": "WORLD",
     "date": "2026-12-25T09:47:23.000Z",
@@ -363,17 +374,6 @@
     "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily"
   },
   {
-    "id": 34,
-    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-    "category": "SPACE",
-    "date": "2026-12-25T05:05:00.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
-    "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
-    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA",
-    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
-  },
-  {
     "id": 35,
     "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
     "category": "SPACE",
@@ -381,7 +381,7 @@
     "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
     "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
     "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
+    "source": "NASA",
     "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
   },
   {
@@ -639,17 +639,6 @@
   },
   {
     "id": 59,
-    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-    "category": "SPACE",
-    "date": "2026-12-24T10:00:00.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
-    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-    "content": "<h2>概要</h2><p>Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.</p><p><a href=\"https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
-  },
-  {
-    "id": 60,
     "title": "MIT engineers turn plastic waste into food ingredients",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -660,7 +649,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
   },
   {
-    "id": 61,
+    "id": 60,
     "title": "MIT engineers turn plastic waste into food ingredients",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -669,6 +658,17 @@
     "content": "<h2>概要</h2><p>The researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.</p><p><a href=\"https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "MIT News Engineering",
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+  },
+  {
+    "id": 61,
+    "title": "AI is giving people an extreme case of future shock",
+    "category": "TECH",
+    "date": "2026-12-24T10:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+    "content": "<h2>概要</h2><p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…</p><p><a href=\"https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
   },
   {
     "id": 62,
@@ -683,17 +683,6 @@
   },
   {
     "id": 63,
-    "title": "AI is giving people an extreme case of future shock",
-    "category": "TECH",
-    "date": "2026-12-24T10:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-    "content": "<h2>概要</h2><p>Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…</p><p><a href=\"https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
-  },
-  {
-    "id": 64,
     "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
     "category": "SPACE",
     "date": "2026-12-24T05:05:00.000Z",
@@ -704,18 +693,7 @@
     "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
   },
   {
-    "id": 65,
-    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-    "category": "SPACE",
-    "date": "2026-12-24T05:05:00.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&#038;h=1282&#038;fit=clip",
-    "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
-    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
-  },
-  {
-    "id": 66,
+    "id": 64,
     "title": "Wage inequality among members hinders unions",
     "category": "TECH",
     "date": "2026-12-24T05:00:00.000Z",
@@ -726,7 +704,7 @@
     "sourceUrl": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224"
   },
   {
-    "id": 67,
+    "id": 65,
     "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
     "category": "SPACE",
     "date": "2026-12-23T22:42:08.000Z",
@@ -737,18 +715,7 @@
     "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
   },
   {
-    "id": 68,
-    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-    "category": "SPACE",
-    "date": "2026-12-23T22:42:08.000Z",
-    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
-    "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
-    "content": "<h2>概要</h2><p>Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]</p><p><a href=\"https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
-  },
-  {
-    "id": 69,
+    "id": 66,
     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
     "category": "WORLD",
     "date": "2026-12-23T20:55:41.000Z",
@@ -759,7 +726,7 @@
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
   },
   {
-    "id": 70,
+    "id": 67,
     "title": "A magical night: MIT music ensembles perform for the New England Patriots and their fans",
     "category": "TECH",
     "date": "2026-12-23T20:00:00.000Z",
@@ -770,7 +737,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-music-ensembles-perform-for-new-england-patriots-and-fans-1223"
   },
   {
-    "id": 71,
+    "id": 68,
     "title": "Physicists use light to “see” an atom, without actually illuminating it",
     "category": "SCIENCE",
     "date": "2026-12-23T17:30:00.000Z",
@@ -781,7 +748,7 @@
     "sourceUrl": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
   },
   {
-    "id": 72,
+    "id": 69,
     "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
     "category": "TECH",
     "date": "2026-12-23T17:29:40.000Z",
@@ -792,7 +759,7 @@
     "sourceUrl": "https://www.zdnet.com/health/whoop-ai-agent-doctor/"
   },
   {
-    "id": 73,
+    "id": 70,
     "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
     "category": "SPACE",
     "date": "2026-12-23T17:00:09.000Z",
@@ -803,84 +770,73 @@
     "sourceUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
   },
   {
+    "id": 71,
+    "title": "The problem with crop-based jet fuel",
+    "category": "TECH",
+    "date": "2026-12-23T17:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+    "content": "<h2>概要</h2><p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+  },
+  {
+    "id": 72,
+    "title": "See the data behind our investigation of deaths at the border",
+    "category": "TECH",
+    "date": "2026-12-23T17:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
+    "content": "<h2>概要</h2><p>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+  },
+  {
+    "id": 73,
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+    "category": "TECH",
+    "date": "2026-12-23T17:00:00.000Z",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+    "content": "<h2>概要</h2><p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+  },
+  {
     "id": 74,
-    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-    "category": "SPACE",
-    "date": "2026-12-23T17:00:09.000Z",
-    "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-    "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
-    "content": "<h2>概要</h2><p>Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]</p><p><a href=\"https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NASA Image of the Day",
-    "sourceUrl": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+    "title": "The problem with crop-based jet fuel",
+    "category": "TECH",
+    "date": "2026-12-23T17:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+    "content": "<h2>概要</h2><p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "MIT Technology Review",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
   },
   {
     "id": 75,
-    "title": "The problem with crop-based jet fuel",
+    "title": "See the data behind our investigation of deaths at the border",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
     "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-    "content": "<h2>概要</h2><p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/\" target=\"_blank\">出典記事を読む</a></p>",
+    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
+    "content": "<h2>概要</h2><p>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
     "id": 76,
-    "title": "See the data behind our investigation of deaths at the border",
+    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
-    "content": "<h2>概要</h2><p>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/\" target=\"_blank\">出典記事を読む</a></p>",
+    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
+    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+    "content": "<h2>概要</h2><p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/\" target=\"_blank\">出典記事を読む</a></p>",
     "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   },
   {
     "id": 77,
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "category": "TECH",
-    "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-    "content": "<h2>概要</h2><p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-  },
-  {
-    "id": 78,
-    "title": "The problem with crop-based jet fuel",
-    "category": "TECH",
-    "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
-    "content": "<h2>概要</h2><p>Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
-  },
-  {
-    "id": 79,
-    "title": "See the data behind our investigation of deaths at the border",
-    "category": "TECH",
-    "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…",
-    "content": "<h2>概要</h2><p>Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information could be broadly useful to a variety of…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
-  },
-  {
-    "id": 80,
-    "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-    "category": "TECH",
-    "date": "2026-12-23T17:00:00.000Z",
-    "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-    "content": "<h2>概要</h2><p>After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…</p><p><a href=\"https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "MIT Technology Review",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
-  },
-  {
-    "id": 81,
     "title": "Study may explain how the adult brain can learn new information quickly",
     "category": "SCIENCE",
     "date": "2026-12-23T16:00:00.000Z",
@@ -891,7 +847,7 @@
     "sourceUrl": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
   },
   {
-    "id": 82,
+    "id": 78,
     "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
     "category": "TECH",
     "date": "2026-12-23T14:40:00.000Z",
@@ -902,7 +858,7 @@
     "sourceUrl": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
   },
   {
-    "id": 83,
+    "id": 79,
     "title": "Hera’s asteroids spotlit in sunlight",
     "category": "SPACE",
     "date": "2026-12-23T13:56:16.000Z",
@@ -913,7 +869,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight"
   },
   {
-    "id": 84,
+    "id": 80,
     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
     "category": "TECH",
     "date": "2026-12-23T12:36:17.000Z",
@@ -924,18 +880,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 85,
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "category": "TECH",
-    "date": "2026-12-23T09:57:01.000Z",
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "content": "<h2>概要</h2><p>Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC Technology",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 86,
+    "id": 81,
     "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
     "category": "WORLD",
     "date": "2026-12-23T06:00:25.000Z",
@@ -946,7 +891,7 @@
     "sourceUrl": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
   },
   {
-    "id": 87,
+    "id": 82,
     "title": "US homeland security orders Somali refugees to leave country or be deported",
     "category": "WORLD",
     "date": "2026-12-23T00:55:17.000Z",
@@ -957,7 +902,7 @@
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
   },
   {
-    "id": 88,
+    "id": 83,
     "title": "I tried Google Home’s big December update – now Gemini gets to the point",
     "category": "TECH",
     "date": "2026-12-22T21:38:31.000Z",
@@ -968,7 +913,7 @@
     "sourceUrl": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/"
   },
   {
-    "id": 89,
+    "id": 84,
     "title": "MIT community in 2026: A year in review",
     "category": "TECH",
     "date": "2026-12-22T20:30:00.000Z",
@@ -979,7 +924,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-year-review-1222"
   },
   {
-    "id": 90,
+    "id": 85,
     "title": "MIT community in 2026: A year in review",
     "category": "SCIENCE",
     "date": "2026-12-22T20:30:00.000Z",
@@ -990,7 +935,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-year-review-1222"
   },
   {
-    "id": 91,
+    "id": 86,
     "title": "MIT community members elected to the National Academy of Inventors for 2026",
     "category": "TECH",
     "date": "2026-12-22T20:15:00.000Z",
@@ -1001,7 +946,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
   },
   {
-    "id": 92,
+    "id": 87,
     "title": "MIT community members elected to the National Academy of Inventors for 2026",
     "category": "SCIENCE",
     "date": "2026-12-22T20:15:00.000Z",
@@ -1012,7 +957,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
   },
   {
-    "id": 93,
+    "id": 88,
     "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
     "category": "TECH",
     "date": "2026-12-22T17:42:10.000Z",
@@ -1023,7 +968,7 @@
     "sourceUrl": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/"
   },
   {
-    "id": 94,
+    "id": 89,
     "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
     "category": "TECH",
     "date": "2026-12-22T16:38:12.000Z",
@@ -1034,7 +979,7 @@
     "sourceUrl": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/"
   },
   {
-    "id": 95,
+    "id": 90,
     "title": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
     "category": "MYSTERY",
     "date": "2026-12-22T15:00:00.000Z",
@@ -1045,7 +990,7 @@
     "sourceUrl": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/"
   },
   {
-    "id": 96,
+    "id": 91,
     "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
     "category": "TECH",
     "date": "2026-12-22T14:59:22.000Z",
@@ -1056,7 +1001,7 @@
     "sourceUrl": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
   },
   {
-    "id": 97,
+    "id": 92,
     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
     "category": "TECH",
     "date": "2026-12-22T10:00:00.000Z",
@@ -1067,7 +1012,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
   },
   {
-    "id": 98,
+    "id": 93,
     "title": "Extended Hera mission will go to unknown asteroid",
     "category": "SPACE",
     "date": "2026-12-22T09:59:14.000Z",
@@ -1078,7 +1023,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid"
   },
   {
-    "id": 99,
+    "id": 94,
     "title": "Artemis solar wing controller tested in Europe",
     "category": "SPACE",
     "date": "2026-12-22T08:58:32.000Z",
@@ -1089,7 +1034,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe"
   },
   {
-    "id": 100,
+    "id": 95,
     "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
     "category": "WORLD",
     "date": "2026-12-22T05:00:56.000Z",
@@ -1100,7 +1045,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
   },
   {
-    "id": 101,
+    "id": 96,
     "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
     "category": "WORLD",
     "date": "2026-12-21T16:37:32.000Z",
@@ -1111,7 +1056,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"
   },
   {
-    "id": 102,
+    "id": 97,
     "title": "New brain for Galileo ",
     "category": "SPACE",
     "date": "2026-12-21T15:12:00.000Z",
@@ -1122,7 +1067,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo"
   },
   {
-    "id": 103,
+    "id": 98,
     "title": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
     "category": "MYSTERY",
     "date": "2026-12-21T15:00:00.000Z",
@@ -1133,7 +1078,7 @@
     "sourceUrl": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/"
   },
   {
-    "id": 104,
+    "id": 99,
     "title": "Hera asteroid mission versus boulders: what next?",
     "category": "SPACE",
     "date": "2026-12-21T13:58:23.000Z",
@@ -1144,7 +1089,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-asteroid-mission-versus-boulders-what-next"
   },
   {
-    "id": 105,
+    "id": 100,
     "title": "This Week’s Awesome Tech Stories From Around the Web (Through December 19)",
     "category": "MYSTERY",
     "date": "2026-12-19T15:00:00.000Z",
