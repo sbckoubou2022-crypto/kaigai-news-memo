@@ -1,6 +1,50 @@
 [
   {
     "id": 1,
+    "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+    "category": "WORLD",
+    "date": "2026-12-27T04:25:20.000Z",
+    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
+    "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+    "content": "<h2>概要</h2><p>The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat</p><p><a href=\"https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+  },
+  {
+    "id": 2,
+    "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "category": "WORLD",
+    "date": "2026-12-27T00:40:13.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "content": "<h2>概要</h2><p>Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 3,
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "category": "WORLD",
+    "date": "2026-12-27T00:38:41.000Z",
+    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "content": "<h2>概要</h2><p>It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "BBC World",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 4,
+    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+    "category": "WORLD",
+    "date": "2026-12-26T22:21:34.000Z",
+    "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6088789-e1",
+    "summary": "The UN names its first female Secretary-General — but only for two months.",
+    "content": "<h2>概要</h2><p>The UN names its first female Secretary-General — but only for two months.</p><p><a href=\"https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NPR World",
+    "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027"
+  },
+  {
+    "id": 5,
     "title": "Brazil swelters under intense Christmas Day heat wave",
     "category": "SCIENCE",
     "date": "2026-12-26T21:10:01.000Z",
@@ -11,7 +55,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html"
   },
   {
-    "id": 2,
+    "id": 6,
     "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
     "category": "SCIENCE",
     "date": "2026-12-26T20:52:43.000Z",
@@ -22,7 +66,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html"
   },
   {
-    "id": 3,
+    "id": 7,
     "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
     "category": "SCIENCE",
     "date": "2026-12-26T20:52:03.000Z",
@@ -33,7 +77,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html"
   },
   {
-    "id": 4,
+    "id": 8,
     "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
     "category": "SPACE",
     "date": "2026-12-26T20:52:03.000Z",
@@ -44,18 +88,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html"
   },
   {
-    "id": 5,
-    "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "category": "WORLD",
-    "date": "2026-12-26T20:45:16.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "content": "<h2>概要</h2><p>The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.</p><p><a href=\"https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 6,
+    "id": 9,
     "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
     "category": "SCIENCE",
     "date": "2026-12-26T19:40:01.000Z",
@@ -66,7 +99,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
   },
   {
-    "id": 7,
+    "id": 10,
     "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
     "category": "WORLD",
     "date": "2026-12-26T19:03:59.000Z",
@@ -77,18 +110,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 8,
-    "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-    "category": "WORLD",
-    "date": "2026-12-26T18:27:47.000Z",
-    "image": "https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80",
-    "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-    "content": "<h2>概要</h2><p>Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.</p><p><a href=\"https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "BBC World",
-    "sourceUrl": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-    "id": 9,
+    "id": 11,
     "title": "Boxing Day sales footfall down 11% year on year",
     "category": "BUSINESS",
     "date": "2026-12-26T18:08:04.000Z",
@@ -99,7 +121,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 10,
+    "id": 12,
     "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
     "category": "WORLD",
     "date": "2026-12-26T17:13:16.000Z",
@@ -110,7 +132,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
   },
   {
-    "id": 11,
+    "id": 13,
     "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
     "category": "SCIENCE",
     "date": "2026-12-26T17:00:01.000Z",
@@ -121,7 +143,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html"
   },
   {
-    "id": 12,
+    "id": 14,
     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
     "category": "WORLD",
     "date": "2026-12-26T16:48:08.000Z",
@@ -132,7 +154,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 13,
+    "id": 15,
     "title": " On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit ",
     "category": "SPACE",
     "date": "2026-12-26T16:26:51.000Z",
@@ -143,7 +165,7 @@
     "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026"
   },
   {
-    "id": 14,
+    "id": 16,
     "title": " January full moon 2027: When, where and how to see the Wolf Moon ",
     "category": "SPACE",
     "date": "2026-12-26T16:00:00.000Z",
@@ -154,7 +176,18 @@
     "sourceUrl": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon"
   },
   {
-    "id": 15,
+    "id": 17,
+    "title": "These Were SingularityHub’s Top 10 Stories in 2026",
+    "category": "MYSTERY",
+    "date": "2026-12-26T15:00:38.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "AI consciousness, a gene editor that replicates and spreads like a virus, and a fierce data-center backlash—it was another wild year in science and technology.\nThe post These Were SingularityHub’s Top 10 Stories in 2026 appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>AI consciousness, a gene editor that replicates and spreads like a virus, and a fierce data-center backlash—it was another wild year in science and technology.\nThe post These Were SingularityHub’s Top 10 Stories in 2026 appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/26/these-were-singularityhubs-top-10-stories-in-2026/"
+  },
+  {
+    "id": 18,
     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
     "category": "WORLD",
     "date": "2026-12-26T13:05:14.000Z",
@@ -165,7 +198,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 16,
+    "id": 19,
     "title": "One company says Congress just gave it a green light for deep-sea mining",
     "category": "TECH",
     "date": "2026-12-26T13:00:00.000Z",
@@ -176,7 +209,7 @@
     "sourceUrl": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
   },
   {
-    "id": 17,
+    "id": 20,
     "title": "UNESCO adds Jerusalem's iconic sesame bread, ka'ak al-Quds, to world heritage list",
     "category": "WORLD",
     "date": "2026-12-26T12:38:11.000Z",
@@ -187,7 +220,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/26/nx-s1-6078171/unesco-adds-jerusalems-iconic-sesame-bread-kaak-al-quds-to-world-heritage-list"
   },
   {
-    "id": 18,
+    "id": 21,
     "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
     "category": "WORLD",
     "date": "2026-12-26T12:00:22.000Z",
@@ -198,7 +231,7 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
   },
   {
-    "id": 19,
+    "id": 22,
     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
     "category": "TECH",
     "date": "2026-12-26T12:00:00.000Z",
@@ -209,7 +242,7 @@
     "sourceUrl": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
   },
   {
-    "id": 20,
+    "id": 23,
     "title": "Do You Need the Apple Pencil for Your iPhone Duo?",
     "category": "TECH",
     "date": "2026-12-26T12:00:00.000Z",
@@ -220,7 +253,7 @@
     "sourceUrl": "https://www.wired.com/story/do-you-need-the-apple-pencil-for-your-iphone-duo/"
   },
   {
-    "id": 21,
+    "id": 24,
     "title": "Boko Haram attack kills dozens of Chadian soldiers",
     "category": "WORLD",
     "date": "2026-12-26T11:32:03.000Z",
@@ -231,7 +264,7 @@
     "sourceUrl": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
   },
   {
-    "id": 22,
+    "id": 25,
     "title": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
     "category": "TECH",
     "date": "2026-12-26T11:31:00.000Z",
@@ -242,7 +275,7 @@
     "sourceUrl": "https://www.wired.com/gallery/the-best-puffer-jacket/"
   },
   {
-    "id": 23,
+    "id": 26,
     "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
     "category": "TECH",
     "date": "2026-12-26T11:00:00.000Z",
@@ -253,7 +286,7 @@
     "sourceUrl": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/"
   },
   {
-    "id": 24,
+    "id": 27,
     "title": "Social Media Is Experiencing Its Big Tobacco Moment",
     "category": "TECH",
     "date": "2026-12-26T11:00:00.000Z",
@@ -264,7 +297,7 @@
     "sourceUrl": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/"
   },
   {
-    "id": 25,
+    "id": 28,
     "title": "Prediction Markets Are Ruining Reality TV",
     "category": "TECH",
     "date": "2026-12-26T11:00:00.000Z",
@@ -275,7 +308,7 @@
     "sourceUrl": "https://www.wired.com/story/expired-tired-wired-reality-tv-prediction-markets/"
   },
   {
-    "id": 26,
+    "id": 29,
     "title": " Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight ",
     "category": "SPACE",
     "date": "2026-12-26T11:00:00.000Z",
@@ -286,7 +319,7 @@
     "sourceUrl": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27"
   },
   {
-    "id": 27,
+    "id": 30,
     "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
     "category": "BUSINESS",
     "date": "2026-12-26T09:50:53.000Z",
@@ -297,18 +330,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 28,
-    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-    "category": "WORLD",
-    "date": "2026-12-26T09:09:57.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
-    "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-    "content": "<h2>概要</h2><p>Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.</p><p><a href=\"https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-  },
-  {
-    "id": 29,
+    "id": 31,
     "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
     "category": "WORLD",
     "date": "2026-12-26T07:15:27.000Z",
@@ -319,7 +341,29 @@
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
   },
   {
-    "id": 30,
+    "id": 32,
+    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+    "category": "SPACE",
+    "date": "2026-12-26T05:05:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&#038;h=1542&#038;fit=clip",
+    "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+  },
+  {
+    "id": 33,
+    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+    "category": "SPACE",
+    "date": "2026-12-26T05:05:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&#038;h=1542&#038;fit=clip",
+    "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+  },
+  {
+    "id": 34,
     "title": "German voice actors who fear being dubbed out of existence by AI",
     "category": "TECH",
     "date": "2026-12-26T00:15:05.000Z",
@@ -330,7 +374,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 31,
+    "id": 35,
     "title": " Scientists make Dune sandworms a reality for underground and undersea exploration ",
     "category": "SPACE",
     "date": "2026-12-25T17:00:00.000Z",
@@ -341,7 +385,7 @@
     "sourceUrl": "https://www.space.com/technology/scientists-make-dune-sandworms-a-reality-for-underground-and-undersea-exploration"
   },
   {
-    "id": 32,
+    "id": 36,
     "title": " High-flying holiday portrait | Space photo of the day for Dec. 25, 2026 ",
     "category": "SPACE",
     "date": "2026-12-25T16:57:39.000Z",
@@ -352,7 +396,18 @@
     "sourceUrl": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026"
   },
   {
-    "id": 33,
+    "id": 37,
+    "title": "The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All?",
+    "category": "MYSTERY",
+    "date": "2026-12-25T15:00:15.000Z",
+    "image": "https://singularityhub.com/uploads/2026/12/file-20261117-64-wrk8ef.jpg",
+    "summary": "If AI is the Fermi Paradox's \"great filter\" then the end is nigh. But there's plenty of reason to be skeptical.\nThe post The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All? appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>If AI is the Fermi Paradox's \"great filter\" then the end is nigh. But there's plenty of reason to be skeptical.\nThe post The Search for Alien Civilizations Has Come Up Empty. Did AI Destroy Them All? appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/25/the-search-for-alien-civilizations-has-come-up-empty-did-ai-destroy-them-all/"
+  },
+  {
+    "id": 38,
     "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
     "category": "SPACE",
     "date": "2026-12-25T14:30:01.000Z",
@@ -363,7 +418,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
   },
   {
-    "id": 34,
+    "id": 39,
     "title": "China warns of global economic chaos over US chip law",
     "category": "TECH",
     "date": "2026-12-25T14:01:20.000Z",
@@ -374,7 +429,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 35,
+    "id": 40,
     "title": "China warns of global economic chaos over US chip law",
     "category": "BUSINESS",
     "date": "2026-12-25T14:01:20.000Z",
@@ -385,7 +440,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 36,
+    "id": 41,
     "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
     "category": "TECH",
     "date": "2026-12-25T13:00:00.000Z",
@@ -396,18 +451,7 @@
     "sourceUrl": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
   },
   {
-    "id": 37,
-    "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-    "category": "WORLD",
-    "date": "2026-12-25T12:21:37.000Z",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2019x1346+0+0/resize/2019x1346!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F99%2F24%2Fe46abc9e45f9b19013849d3251ca%2Fap26359412670323.jpg",
-    "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
-    "content": "<h2>概要</h2><p>Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.</p><p><a href=\"https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message\" target=\"_blank\">出典記事を読む</a></p>",
-    "source": "NPR World",
-    "sourceUrl": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-  },
-  {
-    "id": 38,
+    "id": 42,
     "title": "Jensen Huang and the dark side of the founder myth",
     "category": "TECH",
     "date": "2026-12-25T12:00:00.000Z",
@@ -418,7 +462,7 @@
     "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   },
   {
-    "id": 39,
+    "id": 43,
     "title": "Volkswagen is the canary in China’s automotive coal mine",
     "category": "TECH",
     "date": "2026-12-25T12:00:00.000Z",
@@ -429,7 +473,7 @@
     "sourceUrl": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
   },
   {
-    "id": 40,
+    "id": 44,
     "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
     "category": "TECH",
     "date": "2026-12-25T11:00:28.000Z",
@@ -440,7 +484,7 @@
     "sourceUrl": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/"
   },
   {
-    "id": 41,
+    "id": 45,
     "title": "Tiny trackers are unlocking the lives of insects",
     "category": "TECH",
     "date": "2026-12-25T10:00:00.000Z",
@@ -451,7 +495,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
   },
   {
-    "id": 42,
+    "id": 46,
     "title": "Tiny trackers are unlocking the lives of insects",
     "category": "TECH",
     "date": "2026-12-25T10:00:00.000Z",
@@ -462,7 +506,29 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
   },
   {
-    "id": 43,
+    "id": 47,
+    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+    "category": "SPACE",
+    "date": "2026-12-25T05:05:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
+    "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+  },
+  {
+    "id": 48,
+    "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+    "category": "SPACE",
+    "date": "2026-12-25T05:05:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
+    "summary": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+  },
+  {
+    "id": 49,
     "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
     "category": "SPACE",
     "date": "2026-12-24T20:20:05.000Z",
@@ -473,7 +539,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
   },
   {
-    "id": 44,
+    "id": 50,
     "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
     "category": "TECH",
     "date": "2026-12-24T18:44:38.000Z",
@@ -484,7 +550,7 @@
     "sourceUrl": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/"
   },
   {
-    "id": 45,
+    "id": 51,
     "title": "Astronauts take Christmas Eve spacewalk to replace ISS cooling pump",
     "category": "SPACE",
     "date": "2026-12-24T17:12:28.000Z",
@@ -495,7 +561,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html"
   },
   {
-    "id": 46,
+    "id": 52,
     "title": "Sale of Meta smart glasses banned in Netherlands",
     "category": "TECH",
     "date": "2026-12-24T16:40:54.000Z",
@@ -506,7 +572,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 47,
+    "id": 53,
     "title": "Sale of Meta smart glasses banned in Netherlands",
     "category": "BUSINESS",
     "date": "2026-12-24T16:40:54.000Z",
@@ -517,7 +583,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 48,
+    "id": 54,
     "title": "MIT at COP31: Progress beyond the negotiating table",
     "category": "TECH",
     "date": "2026-12-24T16:40:00.000Z",
@@ -528,7 +594,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224"
   },
   {
-    "id": 49,
+    "id": 55,
     "title": "Surfacing the hidden architecture of synapses ",
     "category": "TECH",
     "date": "2026-12-24T15:50:00.000Z",
@@ -539,7 +605,7 @@
     "sourceUrl": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224"
   },
   {
-    "id": 50,
+    "id": 56,
     "title": "Surfacing the hidden architecture of synapses ",
     "category": "SCIENCE",
     "date": "2026-12-24T15:50:00.000Z",
@@ -550,7 +616,7 @@
     "sourceUrl": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224"
   },
   {
-    "id": 51,
+    "id": 57,
     "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
     "category": "SPACE",
     "date": "2026-12-24T15:47:12.000Z",
@@ -561,7 +627,7 @@
     "sourceUrl": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html"
   },
   {
-    "id": 52,
+    "id": 58,
     "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
     "category": "BUSINESS",
     "date": "2026-12-24T15:28:06.000Z",
@@ -572,7 +638,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 53,
+    "id": 59,
     "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
     "category": "TECH",
     "date": "2026-12-24T15:00:23.000Z",
@@ -583,7 +649,18 @@
     "sourceUrl": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/"
   },
   {
-    "id": 54,
+    "id": 60,
+    "title": "Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers",
+    "category": "MYSTERY",
+    "date": "2026-12-24T15:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "CAR T therapies now target tumors. Next, they'll rally the wider immune system to snuff these cancers out.\nThe post Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>CAR T therapies now target tumors. Next, they'll rally the wider immune system to snuff these cancers out.\nThe post Genetically Engineered T Cells Inch Closer to Defeating Solid Cancers appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/24/genetically-engineered-t-cells-inch-closer-to-defeating-solid-cancers/"
+  },
+  {
+    "id": 61,
     "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
     "category": "TECH",
     "date": "2026-12-24T13:00:41.000Z",
@@ -594,7 +671,7 @@
     "sourceUrl": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/"
   },
   {
-    "id": 55,
+    "id": 62,
     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
     "category": "TECH",
     "date": "2026-12-24T12:52:12.000Z",
@@ -605,7 +682,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 56,
+    "id": 63,
     "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
     "category": "TECH",
     "date": "2026-12-24T12:00:10.000Z",
@@ -616,7 +693,29 @@
     "sourceUrl": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/"
   },
   {
-    "id": 57,
+    "id": 64,
+    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "category": "SPACE",
+    "date": "2026-12-24T10:00:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+    "content": "<h2>概要</h2><p>Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.</p><p><a href=\"https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  },
+  {
+    "id": 65,
+    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "category": "SPACE",
+    "date": "2026-12-24T10:00:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+    "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+    "content": "<h2>概要</h2><p>Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.</p><p><a href=\"https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  },
+  {
+    "id": 66,
     "title": "MIT engineers turn plastic waste into food ingredients",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -627,7 +726,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
   },
   {
-    "id": 58,
+    "id": 67,
     "title": "MIT engineers turn plastic waste into food ingredients",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -638,7 +737,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
   },
   {
-    "id": 59,
+    "id": 68,
     "title": "AI is giving people an extreme case of future shock",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -649,7 +748,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
   },
   {
-    "id": 60,
+    "id": 69,
     "title": "AI is giving people an extreme case of future shock",
     "category": "TECH",
     "date": "2026-12-24T10:00:00.000Z",
@@ -660,7 +759,29 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
   },
   {
-    "id": 61,
+    "id": 70,
+    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+    "category": "SPACE",
+    "date": "2026-12-24T05:05:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&#038;h=1282&#038;fit=clip",
+    "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  },
+  {
+    "id": 71,
+    "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+    "category": "SPACE",
+    "date": "2026-12-24T05:05:00.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&#038;h=1282&#038;fit=clip",
+    "summary": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+    "content": "<h2>概要</h2><p>APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]</p><p><a href=\"https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  },
+  {
+    "id": 72,
     "title": "Wage inequality among members hinders unions",
     "category": "TECH",
     "date": "2026-12-24T05:00:00.000Z",
@@ -671,7 +792,29 @@
     "sourceUrl": "https://news.mit.edu/2026/wage-inequality-among-members-hinders-unions-1224"
   },
   {
-    "id": 62,
+    "id": 73,
+    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "category": "SPACE",
+    "date": "2026-12-23T22:42:08.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+    "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+    "content": "<h2>概要</h2><p>Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]</p><p><a href=\"https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA",
+    "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+  },
+  {
+    "id": 74,
+    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "category": "SPACE",
+    "date": "2026-12-23T22:42:08.000Z",
+    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+    "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+    "content": "<h2>概要</h2><p>Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]</p><p><a href=\"https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "NASA Image of the Day",
+    "sourceUrl": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+  },
+  {
+    "id": 75,
     "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
     "category": "WORLD",
     "date": "2026-12-23T20:55:41.000Z",
@@ -682,7 +825,7 @@
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
   },
   {
-    "id": 63,
+    "id": 76,
     "title": "A magical night: MIT music ensembles perform for the New England Patriots and their fans",
     "category": "TECH",
     "date": "2026-12-23T20:00:00.000Z",
@@ -693,7 +836,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-music-ensembles-perform-for-new-england-patriots-and-fans-1223"
   },
   {
-    "id": 64,
+    "id": 77,
     "title": "Physicists use light to “see” an atom, without actually illuminating it",
     "category": "SCIENCE",
     "date": "2026-12-23T17:30:00.000Z",
@@ -704,7 +847,7 @@
     "sourceUrl": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
   },
   {
-    "id": 65,
+    "id": 78,
     "title": "Whoop wants its AI agent to talk to your doctor – here’s how",
     "category": "TECH",
     "date": "2026-12-23T17:29:40.000Z",
@@ -715,7 +858,7 @@
     "sourceUrl": "https://www.zdnet.com/health/whoop-ai-agent-doctor/"
   },
   {
-    "id": 66,
+    "id": 79,
     "title": "The problem with crop-based jet fuel",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -726,7 +869,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
   },
   {
-    "id": 67,
+    "id": 80,
     "title": "See the data behind our investigation of deaths at the border",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -737,7 +880,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
-    "id": 68,
+    "id": 81,
     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -748,7 +891,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   },
   {
-    "id": 69,
+    "id": 82,
     "title": "The problem with crop-based jet fuel",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -759,7 +902,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/"
   },
   {
-    "id": 70,
+    "id": 83,
     "title": "See the data behind our investigation of deaths at the border",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -770,7 +913,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
   },
   {
-    "id": 71,
+    "id": 84,
     "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
     "category": "TECH",
     "date": "2026-12-23T17:00:00.000Z",
@@ -781,7 +924,7 @@
     "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
   },
   {
-    "id": 72,
+    "id": 85,
     "title": "Study may explain how the adult brain can learn new information quickly",
     "category": "SCIENCE",
     "date": "2026-12-23T16:00:00.000Z",
@@ -792,7 +935,7 @@
     "sourceUrl": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223"
   },
   {
-    "id": 73,
+    "id": 86,
     "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
     "category": "TECH",
     "date": "2026-12-23T14:40:00.000Z",
@@ -803,7 +946,7 @@
     "sourceUrl": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223"
   },
   {
-    "id": 74,
+    "id": 87,
     "title": "Hera’s asteroids spotlit in sunlight",
     "category": "SPACE",
     "date": "2026-12-23T13:56:16.000Z",
@@ -814,7 +957,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-spotlit-in-sunlight"
   },
   {
-    "id": 75,
+    "id": 88,
     "title": "Anthropic's internal AI agents could cheat safety controls, report says",
     "category": "TECH",
     "date": "2026-12-23T12:36:17.000Z",
@@ -825,7 +968,7 @@
     "sourceUrl": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
   },
   {
-    "id": 76,
+    "id": 89,
     "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
     "category": "WORLD",
     "date": "2026-12-23T06:00:25.000Z",
@@ -836,7 +979,7 @@
     "sourceUrl": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics"
   },
   {
-    "id": 77,
+    "id": 90,
     "title": "US homeland security orders Somali refugees to leave country or be deported",
     "category": "WORLD",
     "date": "2026-12-23T00:55:17.000Z",
@@ -847,7 +990,7 @@
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
   },
   {
-    "id": 78,
+    "id": 91,
     "title": "I tried Google Home’s big December update – now Gemini gets to the point",
     "category": "TECH",
     "date": "2026-12-22T21:38:31.000Z",
@@ -858,7 +1001,7 @@
     "sourceUrl": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/"
   },
   {
-    "id": 79,
+    "id": 92,
     "title": "MIT community in 2026: A year in review",
     "category": "TECH",
     "date": "2026-12-22T20:30:00.000Z",
@@ -869,7 +1012,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-year-review-1222"
   },
   {
-    "id": 80,
+    "id": 93,
     "title": "MIT community in 2026: A year in review",
     "category": "SCIENCE",
     "date": "2026-12-22T20:30:00.000Z",
@@ -880,7 +1023,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-year-review-1222"
   },
   {
-    "id": 81,
+    "id": 94,
     "title": "MIT community members elected to the National Academy of Inventors for 2026",
     "category": "TECH",
     "date": "2026-12-22T20:15:00.000Z",
@@ -891,7 +1034,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
   },
   {
-    "id": 82,
+    "id": 95,
     "title": "MIT community members elected to the National Academy of Inventors for 2026",
     "category": "SCIENCE",
     "date": "2026-12-22T20:15:00.000Z",
@@ -902,7 +1045,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
   },
   {
-    "id": 83,
+    "id": 96,
     "title": "This free EFF tool blocks AI summaries from Google and Bing – how to try it",
     "category": "TECH",
     "date": "2026-12-22T17:42:10.000Z",
@@ -913,7 +1056,7 @@
     "sourceUrl": "https://www.zdnet.com/innovation/block-ai-summaries-google-bing-just-links/"
   },
   {
-    "id": 84,
+    "id": 97,
     "title": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
     "category": "TECH",
     "date": "2026-12-22T16:38:12.000Z",
@@ -924,7 +1067,18 @@
     "sourceUrl": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/"
   },
   {
-    "id": 85,
+    "id": 98,
+    "title": "Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail",
+    "category": "MYSTERY",
+    "date": "2026-12-22T15:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons.\nThe post Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>The massive wiring diagram traces long-range connections across the brain, resolving features at the level of individual neurons.\nThe post Scientists Map the Entire Mouse Brain in ‘Unprecedented’ Detail appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/22/scientists-map-the-entire-mouse-brain-in-unprecedented-detail/"
+  },
+  {
+    "id": 99,
     "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
     "category": "TECH",
     "date": "2026-12-22T14:59:22.000Z",
@@ -935,7 +1089,7 @@
     "sourceUrl": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/"
   },
   {
-    "id": 86,
+    "id": 100,
     "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
     "category": "TECH",
     "date": "2026-12-22T10:00:00.000Z",
@@ -946,7 +1100,7 @@
     "sourceUrl": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
   },
   {
-    "id": 87,
+    "id": 101,
     "title": "Extended Hera mission will go to unknown asteroid",
     "category": "SPACE",
     "date": "2026-12-22T09:59:14.000Z",
@@ -957,7 +1111,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/extended-hera-mission-will-go-on-to-unknown-asteroid"
   },
   {
-    "id": 88,
+    "id": 102,
     "title": "Artemis solar wing controller tested in Europe",
     "category": "SPACE",
     "date": "2026-12-22T08:58:32.000Z",
@@ -968,7 +1122,7 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/human-and-robotic-exploration/moon/artemis/artemis-solar-wing-controller-tested-in-europe"
   },
   {
-    "id": 89,
+    "id": 103,
     "title": "New brain for Galileo ",
     "category": "SPACE",
     "date": "2026-12-21T15:12:00.000Z",
@@ -979,7 +1133,18 @@
     "sourceUrl": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo"
   },
   {
-    "id": 90,
+    "id": 104,
+    "title": "Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run",
+    "category": "MYSTERY",
+    "date": "2026-12-21T15:00:00.000Z",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "summary": "Endurance is only one of the boxes practical fusion reactors will need to tick, but the results suggest it's a problem the private sector can crack.\nThe post Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run appeared first on SingularityHub.",
+    "content": "<h2>概要</h2><p>Endurance is only one of the boxes practical fusion reactors will need to tick, but the results suggest it's a problem the private sector can crack.\nThe post Chinese Fusion Startup Breaks 23-Year-Old Record for Longest Plasma Run appeared first on SingularityHub.</p><p><a href=\"https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/\" target=\"_blank\">出典記事を読む</a></p>",
+    "source": "Singularity Hub",
+    "sourceUrl": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/"
+  },
+  {
+    "id": 105,
     "title": "Hera asteroid mission versus boulders: what next?",
     "category": "SPACE",
     "date": "2026-12-21T13:58:23.000Z",
